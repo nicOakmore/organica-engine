@@ -1,0 +1,1929 @@
+employee_id,entity,site,function,fte
+E10001,Valdane DE,Mannheim HQ,Management,1.0
+E10002,Valdane DE,Mannheim HQ,Management,1.0
+E10003,Valdane DE,Mannheim HQ,Management,1.0
+E10004,Valdane DE,Mannheim HQ,Management,1.0
+E10005,Valdane DE,Mannheim HQ,Management,1.0
+E10006,Valdane DE,Mannheim HQ,Management,1.0
+E10007,Valdane DE,Mannheim HQ,Management,1.0
+E10008,Valdane DE,Mannheim HQ,Management,1.0
+E10009,Valdane DE,Mannheim HQ,Management,1.0
+E10010,Valdane CZ,Brno,Management,1.0
+E10011,Valdane CZ,Brno,Management,1.0
+E10012,Valdane US,Charlotte,Management,1.0
+E10013,Valdane US,Charlotte,Management,1.0
+E10014,Valdane CN,Suzhou,Management,1.0
+E10015,Valdane CN,Suzhou,Management,1.0
+E10016,Valdane DE,Mannheim HQ,Purchasing,1.0
+E10017,Valdane DE,Mannheim HQ,Purchasing,1.0
+E10018,Valdane DE,Mannheim HQ,Purchasing,1.0
+E10019,Valdane DE,Mannheim HQ,Purchasing,1.0
+E10020,Valdane DE,Mannheim HQ,Purchasing,1.0
+E10021,Valdane DE,Mannheim HQ,Purchasing,1.0
+E10022,Valdane DE,Mannheim HQ,Purchasing,1.0
+E10023,Valdane DE,Mannheim HQ,Purchasing,1.0
+E10024,Valdane DE,Mannheim HQ,Purchasing,1.0
+E10025,Valdane DE,Mannheim HQ,Purchasing,0.5
+E10026,Valdane DE,Mannheim HQ,Purchasing,1.0
+E10027,Valdane DE,Mannheim HQ,Purchasing,1.0
+E10028,Valdane CZ,Brno,Purchasing,1.0
+E10029,Valdane CZ,Brno,Purchasing,1.0
+E10030,Valdane CZ,Brno,Purchasing,1.0
+E10031,Valdane CZ,Brno,Purchasing,1.0
+E10032,Valdane CZ,Brno,Purchasing,1.0
+E10033,Valdane CZ,Brno,Purchasing,1.0
+E10034,Valdane DE,Mannheim HQ,Marketing,1.0
+E10035,Valdane DE,Mannheim HQ,Marketing,1.0
+E10036,Valdane DE,Mannheim HQ,Marketing,1.0
+E10037,Valdane DE,Mannheim HQ,Marketing,1.0
+E10038,Valdane DE,Mannheim HQ,Marketing,1.0
+E10039,Valdane DE,Mannheim HQ,Marketing,1.0
+E10040,Valdane DE,Mannheim HQ,Marketing,0.5
+E10041,Valdane DE,Mannheim HQ,Marketing,1.0
+E10042,Valdane DE,Mannheim HQ,Marketing,1.0
+E10043,Valdane DE,Mannheim HQ,Finance,1.0
+E10044,Valdane DE,Mannheim HQ,Finance,1.0
+E10045,Valdane DE,Mannheim HQ,Finance,1.0
+E10046,Valdane DE,Mannheim HQ,Finance,1.0
+E10047,Valdane DE,Mannheim HQ,Finance,1.0
+E10048,Valdane DE,Mannheim HQ,Finance,1.0
+E10049,Valdane DE,Mannheim HQ,Finance,1.0
+E10050,Valdane DE,Mannheim HQ,Finance,1.0
+E10051,Valdane DE,Mannheim HQ,Finance,1.0
+E10052,Valdane DE,Mannheim HQ,Finance,1.0
+E10053,Valdane DE,Mannheim HQ,Finance,1.0
+E10054,Valdane DE,Mannheim HQ,Finance,1.0
+E10055,Valdane DE,Mannheim HQ,Finance,1.0
+E10056,Valdane DE,Mannheim HQ,Finance,1.0
+E10057,Valdane DE,Mannheim HQ,Finance,1.0
+E10058,Valdane DE,Mannheim HQ,Finance,1.0
+E10059,Valdane DE,Mannheim HQ,Finance,1.0
+E10060,Valdane DE,Mannheim HQ,Finance,1.0
+E10061,Valdane DE,Mannheim HQ,Finance,1.0
+E10062,Valdane DE,Mannheim HQ,Finance,1.0
+E10063,Valdane DE,Mannheim HQ,Finance,1.0
+E10064,Valdane DE,Mannheim HQ,Finance,1.0
+E10065,Valdane DE,Mannheim HQ,Finance,1.0
+E10066,Valdane DE,Mannheim HQ,Finance,1.0
+E10067,Valdane CZ,Brno,Finance,1.0
+E10068,Valdane CZ,Brno,Finance,1.0
+E10069,Valdane CZ,Brno,Finance,1.0
+E10070,Valdane CZ,Brno,Finance,1.0
+E10071,Valdane CZ,Brno,Finance,1.0
+E10072,Valdane CZ,Brno,Finance,1.0
+E10073,Valdane US,Charlotte,Finance,1.0
+E10074,Valdane US,Charlotte,Finance,1.0
+E10075,Valdane US,Charlotte,Finance,1.0
+E10076,Valdane CN,Suzhou,Finance,1.0
+E10077,Valdane CN,Suzhou,Finance,1.0
+E10078,Valdane CN,Suzhou,Finance,1.0
+E10079,Valdane DE,Mannheim HQ,HR,1.0
+E10080,Valdane DE,Mannheim HQ,HR,1.0
+E10081,Valdane DE,Mannheim HQ,HR,1.0
+E10082,Valdane DE,Mannheim HQ,HR,1.0
+E10083,Valdane DE,Mannheim HQ,HR,1.0
+E10084,Valdane DE,Mannheim HQ,HR,0.5
+E10085,Valdane DE,Mannheim HQ,HR,1.0
+E10086,Valdane DE,Mannheim HQ,HR,1.0
+E10087,Valdane CZ,Brno,HR,1.0
+E10088,Valdane CZ,Brno,HR,1.0
+E10089,Valdane CZ,Brno,HR,1.0
+E10090,Valdane DE,Mannheim HQ,IT,1.0
+E10091,Valdane DE,Mannheim HQ,IT,1.0
+E10092,Valdane DE,Mannheim HQ,IT,1.0
+E10093,Valdane DE,Mannheim HQ,IT,1.0
+E10094,Valdane DE,Mannheim HQ,IT,1.0
+E10095,Valdane DE,Mannheim HQ,IT,1.0
+E10096,Valdane DE,Mannheim HQ,IT,1.0
+E10097,Valdane DE,Mannheim HQ,IT,1.0
+E10098,Valdane DE,Mannheim HQ,IT,1.0
+E10099,Valdane DE,Mannheim HQ,IT,1.0
+E10100,Valdane DE,Mannheim HQ,IT,1.0
+E10101,Valdane DE,Mannheim HQ,IT,1.0
+E10102,Valdane DE,Mannheim HQ,IT,1.0
+E10103,Valdane DE,Mannheim HQ,IT,1.0
+E10104,Valdane DE,Mannheim HQ,IT,1.0
+E10105,Valdane DE,Mannheim HQ,IT,0.5
+E10106,Valdane DE,Mannheim HQ,IT,1.0
+E10107,Valdane DE,Mannheim HQ,IT,1.0
+E10108,Valdane DE,Mannheim HQ,IT,1.0
+E10109,Valdane DE,Mannheim HQ,IT,1.0
+E10110,Valdane DE,Mannheim HQ,IT,1.0
+E10111,Valdane DE,Mannheim HQ,IT,1.0
+E10112,Valdane DE,Mannheim HQ,IT,1.0
+E10113,Valdane DE,Mannheim HQ,IT,1.0
+E10114,Valdane DE,Mannheim HQ,IT,1.0
+E10115,Valdane DE,Mannheim HQ,IT,1.0
+E10116,Valdane DE,Mannheim HQ,IT,1.0
+E10117,Valdane DE,Mannheim HQ,IT,1.0
+E10118,Valdane DE,Mannheim HQ,IT,1.0
+E10119,Valdane DE,Mannheim HQ,IT,1.0
+E10120,Valdane DE,Mannheim HQ,IT,1.0
+E10121,Valdane DE,Mannheim HQ,IT,1.0
+E10122,Valdane DE,Mannheim HQ,IT,1.0
+E10123,Valdane DE,Mannheim HQ,IT,1.0
+E10124,Valdane DE,Mannheim HQ,IT,1.0
+E10125,Valdane DE,Mannheim HQ,IT,0.5
+E10126,Valdane DE,Mannheim HQ,IT,1.0
+E10127,Valdane DE,Mannheim HQ,IT,1.0
+E10128,Valdane DE,Mannheim HQ,IT,1.0
+E10129,Valdane DE,Mannheim HQ,IT,0.5
+E10130,Valdane DE,Mannheim HQ,IT,1.0
+E10131,Valdane CZ,Brno,IT,1.0
+E10132,Valdane CZ,Brno,IT,1.0
+E10133,Valdane CZ,Brno,IT,1.0
+E10134,Valdane CZ,Brno,IT,1.0
+E10135,Valdane CZ,Brno,IT,1.0
+E10136,Valdane US,Charlotte,IT,1.0
+E10137,Valdane US,Charlotte,IT,1.0
+E10138,Valdane MX,Queretaro,IT,1.0
+E10139,Valdane MX,Queretaro,IT,1.0
+E10140,Valdane MX,Queretaro,IT,1.0
+E10141,Valdane MX,Queretaro,IT,1.0
+E10142,Valdane CN,Suzhou,IT,1.0
+E10143,Valdane CN,Suzhou,IT,1.0
+E10144,Valdane CN,Suzhou,IT,1.0
+E10145,Valdane CN,Suzhou,IT,1.0
+E10146,Valdane CN,Suzhou,IT,1.0
+E10147,Valdane CN,Suzhou,IT,1.0
+E10148,Valdane DE,Mannheim HQ,Sales,0.5
+E10149,Valdane DE,Mannheim HQ,Sales,1.0
+E10150,Valdane DE,Mannheim HQ,Sales,1.0
+E10151,Valdane DE,Mannheim HQ,Sales,1.0
+E10152,Valdane DE,Mannheim HQ,Sales,1.0
+E10153,Valdane DE,Mannheim HQ,Sales,1.0
+E10154,Valdane DE,Mannheim HQ,Sales,1.0
+E10155,Valdane DE,Mannheim HQ,Sales,1.0
+E10156,Valdane DE,Mannheim HQ,Sales,1.0
+E10157,Valdane DE,Mannheim HQ,Sales,1.0
+E10158,Valdane DE,Mannheim HQ,Sales,1.0
+E10159,Valdane DE,Mannheim HQ,Sales,1.0
+E10160,Valdane DE,Mannheim HQ,Sales,1.0
+E10161,Valdane DE,Mannheim HQ,Sales,1.0
+E10162,Valdane DE,Mannheim HQ,Sales,1.0
+E10163,Valdane DE,Mannheim HQ,Sales,1.0
+E10164,Valdane DE,Mannheim HQ,Sales,1.0
+E10165,Valdane US,Charlotte,Sales,1.0
+E10166,Valdane US,Charlotte,Sales,1.0
+E10167,Valdane US,Charlotte,Sales,1.0
+E10168,Valdane US,Charlotte,Sales,1.0
+E10169,Valdane US,Charlotte,Sales,1.0
+E10170,Valdane US,Charlotte,Sales,1.0
+E10171,Valdane US,Charlotte,Sales,1.0
+E10172,Valdane US,Charlotte,Sales,1.0
+E10173,Valdane US,Charlotte,Sales,1.0
+E10174,Valdane US,Charlotte,Sales,1.0
+E10175,Valdane US,Charlotte,Sales,1.0
+E10176,Valdane US,Charlotte,Sales,1.0
+E10177,Valdane US,Charlotte,Sales,0.5
+E10178,Valdane US,Charlotte,Sales,1.0
+E10179,Valdane CZ,Brno,Sales,1.0
+E10180,Valdane CZ,Brno,Sales,1.0
+E10181,Valdane CZ,Brno,Sales,1.0
+E10182,Valdane CZ,Brno,Sales,1.0
+E10183,Valdane CZ,Brno,Sales,1.0
+E10184,Valdane CZ,Brno,Sales,1.0
+E10185,Valdane CZ,Brno,Sales,1.0
+E10186,Valdane CZ,Brno,Sales,1.0
+E10187,Valdane CZ,Brno,Sales,1.0
+E10188,Valdane MX,Queretaro,Sales,1.0
+E10189,Valdane MX,Queretaro,Sales,1.0
+E10190,Valdane MX,Queretaro,Sales,1.0
+E10191,Valdane MX,Queretaro,Sales,1.0
+E10192,Valdane MX,Queretaro,Sales,1.0
+E10193,Valdane MX,Queretaro,Sales,1.0
+E10194,Valdane MX,Queretaro,Sales,1.0
+E10195,Valdane MX,Queretaro,Sales,1.0
+E10196,Valdane CN,Suzhou,Sales,1.0
+E10197,Valdane CN,Suzhou,Sales,1.0
+E10198,Valdane CN,Suzhou,Sales,1.0
+E10199,Valdane CN,Suzhou,Sales,1.0
+E10200,Valdane CN,Suzhou,Sales,1.0
+E10201,Valdane CN,Suzhou,Sales,0.5
+E10202,Valdane CN,Suzhou,Sales,1.0
+E10203,Valdane CN,Suzhou,Sales,1.0
+E10204,Valdane CN,Suzhou,Sales,1.0
+E10205,Valdane IN,Pune,Sales,1.0
+E10206,Valdane IN,Pune,Sales,1.0
+E10207,Valdane IN,Pune,Sales,1.0
+E10208,Valdane IN,Pune,Sales,1.0
+E10209,Valdane IN,Pune,Sales,1.0
+E10210,Valdane DE,Mannheim Werk,Customer service,1.0
+E10211,Valdane DE,Mannheim Werk,Customer service,1.0
+E10212,Valdane DE,Mannheim Werk,Customer service,1.0
+E10213,Valdane DE,Mannheim Werk,Customer service,1.0
+E10214,Valdane DE,Mannheim Werk,Customer service,1.0
+E10215,Valdane DE,Mannheim Werk,Customer service,1.0
+E10216,Valdane DE,Mannheim Werk,Customer service,1.0
+E10217,Valdane DE,Mannheim Werk,Customer service,1.0
+E10218,Valdane DE,Mannheim Werk,Customer service,1.0
+E10219,Valdane DE,Mannheim Werk,Customer service,1.0
+E10220,Valdane DE,Mannheim Werk,Customer service,1.0
+E10221,Valdane DE,Mannheim Werk,Customer service,1.0
+E10222,Valdane DE,Mannheim Werk,Customer service,1.0
+E10223,Valdane DE,Mannheim Werk,Customer service,1.0
+E10224,Valdane DE,Mannheim Werk,Customer service,1.0
+E10225,Valdane DE,Mannheim Werk,Customer service,1.0
+E10226,Valdane DE,Mannheim Werk,Customer service,1.0
+E10227,Valdane DE,Mannheim Werk,Customer service,1.0
+E10228,Valdane DE,Mannheim Werk,Customer service,1.0
+E10229,Valdane DE,Mannheim Werk,Customer service,1.0
+E10230,Valdane DE,Mannheim Werk,Customer service,1.0
+E10231,Valdane DE,Mannheim Werk,Customer service,1.0
+E10232,Valdane CZ,Brno,Customer service,1.0
+E10233,Valdane CZ,Brno,Customer service,1.0
+E10234,Valdane CZ,Brno,Customer service,1.0
+E10235,Valdane CZ,Brno,Customer service,1.0
+E10236,Valdane CZ,Brno,Customer service,1.0
+E10237,Valdane CZ,Brno,Customer service,1.0
+E10238,Valdane CZ,Brno,Customer service,1.0
+E10239,Valdane CZ,Brno,Customer service,0.5
+E10240,Valdane CZ,Brno,Customer service,1.0
+E10241,Valdane CZ,Brno,Customer service,1.0
+E10242,Valdane US,Charlotte,Customer service,1.0
+E10243,Valdane US,Charlotte,Customer service,0.5
+E10244,Valdane US,Charlotte,Customer service,1.0
+E10245,Valdane US,Charlotte,Customer service,1.0
+E10246,Valdane US,Charlotte,Customer service,1.0
+E10247,Valdane US,Charlotte,Customer service,1.0
+E10248,Valdane US,Charlotte,Customer service,1.0
+E10249,Valdane US,Charlotte,Customer service,1.0
+E10250,Valdane US,Charlotte,Customer service,1.0
+E10251,Valdane US,Charlotte,Customer service,1.0
+E10252,Valdane CN,Suzhou,Customer service,1.0
+E10253,Valdane CN,Suzhou,Customer service,0.5
+E10254,Valdane CN,Suzhou,Customer service,1.0
+E10255,Valdane CN,Suzhou,Customer service,1.0
+E10256,Valdane CN,Suzhou,Customer service,1.0
+E10257,Valdane CN,Suzhou,Customer service,1.0
+E10258,Valdane CN,Suzhou,Customer service,1.0
+E10259,Valdane CN,Suzhou,Customer service,1.0
+E10260,Valdane DE,Karlsruhe R&D,R&D,0.5
+E10261,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10262,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10263,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10264,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10265,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10266,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10267,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10268,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10269,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10270,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10271,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10272,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10273,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10274,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10275,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10276,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10277,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10278,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10279,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10280,Valdane DE,Karlsruhe R&D,R&D,0.5
+E10281,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10282,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10283,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10284,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10285,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10286,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10287,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10288,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10289,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10290,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10291,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10292,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10293,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10294,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10295,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10296,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10297,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10298,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10299,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10300,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10301,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10302,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10303,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10304,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10305,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10306,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10307,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10308,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10309,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10310,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10311,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10312,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10313,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10314,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10315,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10316,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10317,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10318,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10319,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10320,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10321,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10322,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10323,Valdane DE,Karlsruhe R&D,R&D,0.5
+E10324,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10325,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10326,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10327,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10328,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10329,Valdane DE,Karlsruhe R&D,R&D,1.0
+E10330,Valdane IN,Pune Tech Centre,R&D,1.0
+E10331,Valdane IN,Pune Tech Centre,R&D,1.0
+E10332,Valdane IN,Pune Tech Centre,R&D,1.0
+E10333,Valdane IN,Pune Tech Centre,R&D,1.0
+E10334,Valdane IN,Pune Tech Centre,R&D,1.0
+E10335,Valdane IN,Pune Tech Centre,R&D,1.0
+E10336,Valdane IN,Pune Tech Centre,R&D,1.0
+E10337,Valdane IN,Pune Tech Centre,R&D,1.0
+E10338,Valdane IN,Pune Tech Centre,R&D,1.0
+E10339,Valdane IN,Pune Tech Centre,R&D,1.0
+E10340,Valdane IN,Pune Tech Centre,R&D,1.0
+E10341,Valdane IN,Pune Tech Centre,R&D,1.0
+E10342,Valdane IN,Pune Tech Centre,R&D,1.0
+E10343,Valdane IN,Pune Tech Centre,R&D,1.0
+E10344,Valdane IN,Pune Tech Centre,R&D,1.0
+E10345,Valdane IN,Pune Tech Centre,R&D,1.0
+E10346,Valdane IN,Pune Tech Centre,R&D,0.5
+E10347,Valdane IN,Pune Tech Centre,R&D,1.0
+E10348,Valdane IN,Pune Tech Centre,R&D,1.0
+E10349,Valdane IN,Pune Tech Centre,R&D,1.0
+E10350,Valdane IN,Pune Tech Centre,R&D,1.0
+E10351,Valdane IN,Pune Tech Centre,R&D,1.0
+E10352,Valdane IN,Pune Tech Centre,R&D,1.0
+E10353,Valdane IN,Pune Tech Centre,R&D,1.0
+E10354,Valdane IN,Pune Tech Centre,R&D,1.0
+E10355,Valdane IN,Pune Tech Centre,R&D,1.0
+E10356,Valdane IN,Pune Tech Centre,R&D,1.0
+E10357,Valdane IN,Pune Tech Centre,R&D,1.0
+E10358,Valdane IN,Pune Tech Centre,R&D,1.0
+E10359,Valdane IN,Pune Tech Centre,R&D,1.0
+E10360,Valdane IN,Pune Tech Centre,R&D,1.0
+E10361,Valdane IN,Pune Tech Centre,R&D,1.0
+E10362,Valdane IN,Pune Tech Centre,R&D,1.0
+E10363,Valdane IN,Pune Tech Centre,R&D,1.0
+E10364,Valdane IN,Pune Tech Centre,R&D,1.0
+E10365,Valdane IN,Pune Tech Centre,R&D,1.0
+E10366,Valdane IN,Pune Tech Centre,R&D,1.0
+E10367,Valdane IN,Pune Tech Centre,R&D,1.0
+E10368,Valdane IN,Pune Tech Centre,R&D,0.5
+E10369,Valdane IN,Pune Tech Centre,R&D,1.0
+E10370,Valdane IN,Pune Tech Centre,R&D,0.5
+E10371,Valdane IN,Pune Tech Centre,R&D,1.0
+E10372,Valdane IN,Pune Tech Centre,R&D,1.0
+E10373,Valdane IN,Pune Tech Centre,R&D,0.5
+E10374,Valdane IN,Pune Tech Centre,R&D,1.0
+E10375,Valdane IN,Pune Tech Centre,R&D,1.0
+E10376,Valdane IN,Pune Tech Centre,R&D,0.5
+E10377,Valdane IN,Pune Tech Centre,R&D,1.0
+E10378,Valdane IN,Pune Tech Centre,R&D,1.0
+E10379,Valdane IN,Pune Tech Centre,R&D,1.0
+E10380,Valdane DE,Mannheim Werk,Process management,1.0
+E10381,Valdane DE,Mannheim Werk,Process management,1.0
+E10382,Valdane DE,Mannheim Werk,Process management,1.0
+E10383,Valdane DE,Mannheim Werk,Process management,1.0
+E10384,Valdane DE,Mannheim Werk,Process management,1.0
+E10385,Valdane DE,Mannheim Werk,Process management,1.0
+E10386,Valdane DE,Mannheim Werk,Process management,1.0
+E10387,Valdane DE,Mannheim Werk,Process management,1.0
+E10388,Valdane DE,Mannheim Werk,Process management,1.0
+E10389,Valdane DE,Mannheim Werk,Process management,1.0
+E10390,Valdane DE,Mannheim Werk,Process management,1.0
+E10391,Valdane DE,Mannheim Werk,Process management,1.0
+E10392,Valdane DE,Mannheim Werk,Process management,1.0
+E10393,Valdane DE,Mannheim Werk,Process management,1.0
+E10394,Valdane DE,Mannheim Werk,Process management,1.0
+E10395,Valdane DE,Mannheim Werk,Process management,1.0
+E10396,Valdane DE,Mannheim Werk,Process management,1.0
+E10397,Valdane DE,Mannheim Werk,Process management,1.0
+E10398,Valdane DE,Mannheim Werk,Process management,1.0
+E10399,Valdane DE,Mannheim Werk,Process management,1.0
+E10400,Valdane DE,Mannheim Werk,Process management,1.0
+E10401,Valdane DE,Mannheim Werk,Process management,1.0
+E10402,Valdane DE,Mannheim Werk,Process management,1.0
+E10403,Valdane DE,Mannheim Werk,Process management,1.0
+E10404,Valdane DE,Mannheim Werk,Process management,1.0
+E10405,Valdane DE,Mannheim Werk,Process management,1.0
+E10406,Valdane DE,Mannheim Werk,Process management,1.0
+E10407,Valdane DE,Mannheim Werk,Process management,0.5
+E10408,Valdane DE,Mannheim Werk,Process management,1.0
+E10409,Valdane DE,Mannheim Werk,Process management,1.0
+E10410,Valdane DE,Pforzheim,Process management,1.0
+E10411,Valdane DE,Pforzheim,Process management,1.0
+E10412,Valdane DE,Pforzheim,Process management,1.0
+E10413,Valdane DE,Pforzheim,Process management,0.5
+E10414,Valdane DE,Pforzheim,Process management,1.0
+E10415,Valdane DE,Pforzheim,Process management,1.0
+E10416,Valdane DE,Pforzheim,Process management,1.0
+E10417,Valdane DE,Pforzheim,Process management,1.0
+E10418,Valdane DE,Pforzheim,Process management,1.0
+E10419,Valdane DE,Pforzheim,Process management,1.0
+E10420,Valdane DE,Pforzheim,Process management,1.0
+E10421,Valdane DE,Pforzheim,Process management,1.0
+E10422,Valdane DE,Pforzheim,Process management,1.0
+E10423,Valdane DE,Pforzheim,Process management,1.0
+E10424,Valdane CZ,Brno,Process management,1.0
+E10425,Valdane CZ,Brno,Process management,1.0
+E10426,Valdane CZ,Brno,Process management,1.0
+E10427,Valdane CZ,Brno,Process management,0.5
+E10428,Valdane CZ,Brno,Process management,1.0
+E10429,Valdane CZ,Brno,Process management,1.0
+E10430,Valdane CZ,Brno,Process management,1.0
+E10431,Valdane CZ,Brno,Process management,1.0
+E10432,Valdane CZ,Brno,Process management,1.0
+E10433,Valdane CZ,Brno,Process management,1.0
+E10434,Valdane CZ,Brno,Process management,1.0
+E10435,Valdane CZ,Brno,Process management,1.0
+E10436,Valdane CZ,Brno,Process management,1.0
+E10437,Valdane CZ,Brno,Process management,1.0
+E10438,Valdane CZ,Brno,Process management,1.0
+E10439,Valdane CZ,Brno,Process management,1.0
+E10440,Valdane CZ,Brno,Process management,0.5
+E10441,Valdane CZ,Brno,Process management,1.0
+E10442,Valdane CZ,Brno,Process management,1.0
+E10443,Valdane CZ,Brno,Process management,1.0
+E10444,Valdane CZ,Ostrava,Process management,1.0
+E10445,Valdane CZ,Ostrava,Process management,1.0
+E10446,Valdane CZ,Ostrava,Process management,1.0
+E10447,Valdane CZ,Ostrava,Process management,1.0
+E10448,Valdane CZ,Ostrava,Process management,1.0
+E10449,Valdane CZ,Ostrava,Process management,1.0
+E10450,Valdane CZ,Ostrava,Process management,1.0
+E10451,Valdane CZ,Ostrava,Process management,1.0
+E10452,Valdane CZ,Ostrava,Process management,1.0
+E10453,Valdane CZ,Ostrava,Process management,1.0
+E10454,Valdane US,Charlotte,Process management,0.5
+E10455,Valdane US,Charlotte,Process management,1.0
+E10456,Valdane US,Charlotte,Process management,1.0
+E10457,Valdane US,Charlotte,Process management,1.0
+E10458,Valdane US,Charlotte,Process management,1.0
+E10459,Valdane US,Charlotte,Process management,1.0
+E10460,Valdane US,Charlotte,Process management,1.0
+E10461,Valdane US,Charlotte,Process management,1.0
+E10462,Valdane US,Charlotte,Process management,1.0
+E10463,Valdane US,Charlotte,Process management,0.5
+E10464,Valdane MX,Queretaro,Process management,1.0
+E10465,Valdane MX,Queretaro,Process management,0.5
+E10466,Valdane MX,Queretaro,Process management,1.0
+E10467,Valdane MX,Queretaro,Process management,1.0
+E10468,Valdane MX,Queretaro,Process management,1.0
+E10469,Valdane MX,Queretaro,Process management,1.0
+E10470,Valdane MX,Queretaro,Process management,1.0
+E10471,Valdane MX,Queretaro,Process management,1.0
+E10472,Valdane MX,Queretaro,Process management,1.0
+E10473,Valdane MX,Queretaro,Process management,1.0
+E10474,Valdane MX,Queretaro,Process management,1.0
+E10475,Valdane MX,Queretaro,Process management,1.0
+E10476,Valdane CN,Suzhou,Process management,1.0
+E10477,Valdane CN,Suzhou,Process management,1.0
+E10478,Valdane CN,Suzhou,Process management,1.0
+E10479,Valdane CN,Suzhou,Process management,1.0
+E10480,Valdane CN,Suzhou,Process management,1.0
+E10481,Valdane CN,Suzhou,Process management,1.0
+E10482,Valdane CN,Suzhou,Process management,1.0
+E10483,Valdane CN,Suzhou,Process management,1.0
+E10484,Valdane CN,Suzhou,Process management,1.0
+E10485,Valdane CN,Suzhou,Process management,1.0
+E10486,Valdane CN,Suzhou,Process management,1.0
+E10487,Valdane CN,Suzhou,Process management,1.0
+E10488,Valdane CN,Suzhou,Process management,1.0
+E10489,Valdane CN,Suzhou,Process management,1.0
+E10490,Valdane DE,Mannheim Werk,Quality & RA,1.0
+E10491,Valdane DE,Mannheim Werk,Quality & RA,1.0
+E10492,Valdane DE,Mannheim Werk,Quality & RA,1.0
+E10493,Valdane DE,Mannheim Werk,Quality & RA,1.0
+E10494,Valdane DE,Mannheim Werk,Quality & RA,1.0
+E10495,Valdane DE,Mannheim Werk,Quality & RA,1.0
+E10496,Valdane DE,Mannheim Werk,Quality & RA,1.0
+E10497,Valdane DE,Mannheim Werk,Quality & RA,1.0
+E10498,Valdane DE,Mannheim Werk,Quality & RA,1.0
+E10499,Valdane DE,Mannheim Werk,Quality & RA,1.0
+E10500,Valdane DE,Mannheim Werk,Quality & RA,1.0
+E10501,Valdane DE,Mannheim Werk,Quality & RA,1.0
+E10502,Valdane DE,Mannheim Werk,Quality & RA,1.0
+E10503,Valdane DE,Mannheim Werk,Quality & RA,1.0
+E10504,Valdane DE,Mannheim Werk,Quality & RA,1.0
+E10505,Valdane DE,Mannheim Werk,Quality & RA,1.0
+E10506,Valdane DE,Mannheim Werk,Quality & RA,0.5
+E10507,Valdane DE,Mannheim Werk,Quality & RA,1.0
+E10508,Valdane DE,Mannheim Werk,Quality & RA,1.0
+E10509,Valdane DE,Mannheim Werk,Quality & RA,1.0
+E10510,Valdane CZ,Brno,Quality & RA,1.0
+E10511,Valdane CZ,Brno,Quality & RA,1.0
+E10512,Valdane CZ,Brno,Quality & RA,1.0
+E10513,Valdane CZ,Brno,Quality & RA,1.0
+E10514,Valdane CZ,Brno,Quality & RA,1.0
+E10515,Valdane CZ,Brno,Quality & RA,1.0
+E10516,Valdane CZ,Brno,Quality & RA,1.0
+E10517,Valdane CZ,Brno,Quality & RA,1.0
+E10518,Valdane CZ,Brno,Quality & RA,1.0
+E10519,Valdane CZ,Brno,Quality & RA,1.0
+E10520,Valdane CZ,Brno,Quality & RA,1.0
+E10521,Valdane CZ,Brno,Quality & RA,1.0
+E10522,Valdane CZ,Brno,Quality & RA,1.0
+E10523,Valdane CZ,Brno,Quality & RA,1.0
+E10524,Valdane MX,Queretaro,Quality & RA,1.0
+E10525,Valdane MX,Queretaro,Quality & RA,1.0
+E10526,Valdane MX,Queretaro,Quality & RA,1.0
+E10527,Valdane MX,Queretaro,Quality & RA,1.0
+E10528,Valdane MX,Queretaro,Quality & RA,1.0
+E10529,Valdane MX,Queretaro,Quality & RA,1.0
+E10530,Valdane MX,Queretaro,Quality & RA,1.0
+E10531,Valdane MX,Queretaro,Quality & RA,1.0
+E10532,Valdane MX,Queretaro,Quality & RA,1.0
+E10533,Valdane MX,Queretaro,Quality & RA,1.0
+E10534,Valdane MX,Queretaro,Quality & RA,1.0
+E10535,Valdane MX,Queretaro,Quality & RA,1.0
+E10536,Valdane CN,Suzhou,Quality & RA,1.0
+E10537,Valdane CN,Suzhou,Quality & RA,1.0
+E10538,Valdane CN,Suzhou,Quality & RA,1.0
+E10539,Valdane CN,Suzhou,Quality & RA,1.0
+E10540,Valdane CN,Suzhou,Quality & RA,1.0
+E10541,Valdane CN,Suzhou,Quality & RA,1.0
+E10542,Valdane CN,Suzhou,Quality & RA,1.0
+E10543,Valdane CN,Suzhou,Quality & RA,1.0
+E10544,Valdane CN,Suzhou,Quality & RA,1.0
+E10545,Valdane CN,Suzhou,Quality & RA,1.0
+E10546,Valdane CN,Suzhou,Quality & RA,1.0
+E10547,Valdane CN,Suzhou,Quality & RA,1.0
+E10548,Valdane DE,Pforzheim,Quality & RA,1.0
+E10549,Valdane DE,Pforzheim,Quality & RA,1.0
+E10550,Valdane DE,Pforzheim,Quality & RA,1.0
+E10551,Valdane DE,Pforzheim,Quality & RA,1.0
+E10552,Valdane DE,Pforzheim,Quality & RA,1.0
+E10553,Valdane DE,Pforzheim,Quality & RA,1.0
+E10554,Valdane IN,Pune,Quality & RA,1.0
+E10555,Valdane IN,Pune,Quality & RA,1.0
+E10556,Valdane IN,Pune,Quality & RA,1.0
+E10557,Valdane IN,Pune,Quality & RA,1.0
+E10558,Valdane IN,Pune,Quality & RA,1.0
+E10559,Valdane IN,Pune,Quality & RA,1.0
+E10560,Valdane DE,Mannheim Werk,Logistics,1.0
+E10561,Valdane DE,Mannheim Werk,Logistics,1.0
+E10562,Valdane DE,Mannheim Werk,Logistics,1.0
+E10563,Valdane DE,Mannheim Werk,Logistics,1.0
+E10564,Valdane DE,Mannheim Werk,Logistics,1.0
+E10565,Valdane DE,Mannheim Werk,Logistics,1.0
+E10566,Valdane DE,Mannheim Werk,Logistics,1.0
+E10567,Valdane DE,Mannheim Werk,Logistics,1.0
+E10568,Valdane DE,Mannheim Werk,Logistics,1.0
+E10569,Valdane DE,Mannheim Werk,Logistics,0.5
+E10570,Valdane DE,Mannheim Werk,Logistics,1.0
+E10571,Valdane DE,Mannheim Werk,Logistics,1.0
+E10572,Valdane DE,Mannheim Werk,Logistics,1.0
+E10573,Valdane DE,Mannheim Werk,Logistics,0.5
+E10574,Valdane DE,Mannheim Werk,Logistics,1.0
+E10575,Valdane DE,Mannheim Werk,Logistics,1.0
+E10576,Valdane DE,Mannheim Werk,Logistics,1.0
+E10577,Valdane DE,Mannheim Werk,Logistics,1.0
+E10578,Valdane DE,Mannheim Werk,Logistics,1.0
+E10579,Valdane DE,Mannheim Werk,Logistics,1.0
+E10580,Valdane DE,Mannheim Werk,Logistics,1.0
+E10581,Valdane DE,Mannheim Werk,Logistics,1.0
+E10582,Valdane DE,Mannheim Werk,Logistics,1.0
+E10583,Valdane DE,Mannheim Werk,Logistics,1.0
+E10584,Valdane DE,Mannheim Werk,Logistics,1.0
+E10585,Valdane DE,Mannheim Werk,Logistics,1.0
+E10586,Valdane DE,Mannheim Werk,Logistics,1.0
+E10587,Valdane DE,Mannheim Werk,Logistics,1.0
+E10588,Valdane DE,Mannheim Werk,Logistics,1.0
+E10589,Valdane DE,Mannheim Werk,Logistics,0.5
+E10590,Valdane DE,Mannheim Werk,Logistics,1.0
+E10591,Valdane DE,Mannheim Werk,Logistics,1.0
+E10592,Valdane DE,Mannheim Werk,Logistics,1.0
+E10593,Valdane DE,Mannheim Werk,Logistics,1.0
+E10594,Valdane DE,Mannheim Werk,Logistics,1.0
+E10595,Valdane DE,Mannheim Werk,Logistics,1.0
+E10596,Valdane DE,Mannheim Werk,Logistics,1.0
+E10597,Valdane DE,Mannheim Werk,Logistics,1.0
+E10598,Valdane DE,Mannheim Werk,Logistics,1.0
+E10599,Valdane DE,Mannheim Werk,Logistics,1.0
+E10600,Valdane DE,Mannheim Werk,Logistics,1.0
+E10601,Valdane DE,Mannheim Werk,Logistics,1.0
+E10602,Valdane DE,Mannheim Werk,Logistics,1.0
+E10603,Valdane DE,Mannheim Werk,Logistics,1.0
+E10604,Valdane DE,Mannheim Werk,Logistics,1.0
+E10605,Valdane CZ,Brno,Logistics,1.0
+E10606,Valdane CZ,Brno,Logistics,1.0
+E10607,Valdane CZ,Brno,Logistics,1.0
+E10608,Valdane CZ,Brno,Logistics,1.0
+E10609,Valdane CZ,Brno,Logistics,1.0
+E10610,Valdane CZ,Brno,Logistics,1.0
+E10611,Valdane CZ,Brno,Logistics,1.0
+E10612,Valdane CZ,Brno,Logistics,1.0
+E10613,Valdane CZ,Brno,Logistics,1.0
+E10614,Valdane CZ,Brno,Logistics,1.0
+E10615,Valdane CZ,Brno,Logistics,0.5
+E10616,Valdane CZ,Brno,Logistics,1.0
+E10617,Valdane CZ,Brno,Logistics,1.0
+E10618,Valdane CZ,Brno,Logistics,1.0
+E10619,Valdane CZ,Brno,Logistics,1.0
+E10620,Valdane CZ,Brno,Logistics,1.0
+E10621,Valdane CZ,Brno,Logistics,1.0
+E10622,Valdane CZ,Brno,Logistics,1.0
+E10623,Valdane CZ,Brno,Logistics,1.0
+E10624,Valdane CZ,Brno,Logistics,1.0
+E10625,Valdane CZ,Brno,Logistics,1.0
+E10626,Valdane CZ,Brno,Logistics,1.0
+E10627,Valdane CZ,Brno,Logistics,1.0
+E10628,Valdane CZ,Brno,Logistics,1.0
+E10629,Valdane CZ,Brno,Logistics,1.0
+E10630,Valdane CZ,Brno,Logistics,1.0
+E10631,Valdane CZ,Brno,Logistics,1.0
+E10632,Valdane CZ,Brno,Logistics,1.0
+E10633,Valdane CZ,Brno,Logistics,1.0
+E10634,Valdane CZ,Brno,Logistics,1.0
+E10635,Valdane US,Charlotte,Logistics,1.0
+E10636,Valdane US,Charlotte,Logistics,1.0
+E10637,Valdane US,Charlotte,Logistics,1.0
+E10638,Valdane US,Charlotte,Logistics,1.0
+E10639,Valdane US,Charlotte,Logistics,1.0
+E10640,Valdane US,Charlotte,Logistics,1.0
+E10641,Valdane US,Charlotte,Logistics,1.0
+E10642,Valdane US,Charlotte,Logistics,1.0
+E10643,Valdane US,Charlotte,Logistics,1.0
+E10644,Valdane US,Charlotte,Logistics,1.0
+E10645,Valdane US,Charlotte,Logistics,1.0
+E10646,Valdane US,Charlotte,Logistics,0.5
+E10647,Valdane US,Charlotte,Logistics,1.0
+E10648,Valdane US,Charlotte,Logistics,0.5
+E10649,Valdane MX,Queretaro,Logistics,1.0
+E10650,Valdane MX,Queretaro,Logistics,1.0
+E10651,Valdane MX,Queretaro,Logistics,1.0
+E10652,Valdane MX,Queretaro,Logistics,1.0
+E10653,Valdane MX,Queretaro,Logistics,1.0
+E10654,Valdane MX,Queretaro,Logistics,1.0
+E10655,Valdane MX,Queretaro,Logistics,1.0
+E10656,Valdane MX,Queretaro,Logistics,1.0
+E10657,Valdane MX,Queretaro,Logistics,1.0
+E10658,Valdane MX,Queretaro,Logistics,1.0
+E10659,Valdane MX,Queretaro,Logistics,1.0
+E10660,Valdane MX,Queretaro,Logistics,1.0
+E10661,Valdane MX,Queretaro,Logistics,1.0
+E10662,Valdane MX,Queretaro,Logistics,1.0
+E10663,Valdane MX,Queretaro,Logistics,1.0
+E10664,Valdane MX,Queretaro,Logistics,1.0
+E10665,Valdane MX,Queretaro,Logistics,1.0
+E10666,Valdane MX,Queretaro,Logistics,1.0
+E10667,Valdane MX,Queretaro,Logistics,1.0
+E10668,Valdane MX,Queretaro,Logistics,0.5
+E10669,Valdane CN,Suzhou,Logistics,1.0
+E10670,Valdane CN,Suzhou,Logistics,1.0
+E10671,Valdane CN,Suzhou,Logistics,1.0
+E10672,Valdane CN,Suzhou,Logistics,1.0
+E10673,Valdane CN,Suzhou,Logistics,1.0
+E10674,Valdane CN,Suzhou,Logistics,1.0
+E10675,Valdane CN,Suzhou,Logistics,1.0
+E10676,Valdane CN,Suzhou,Logistics,1.0
+E10677,Valdane CN,Suzhou,Logistics,1.0
+E10678,Valdane CN,Suzhou,Logistics,1.0
+E10679,Valdane CN,Suzhou,Logistics,1.0
+E10680,Valdane CN,Suzhou,Logistics,1.0
+E10681,Valdane CN,Suzhou,Logistics,1.0
+E10682,Valdane CN,Suzhou,Logistics,1.0
+E10683,Valdane CN,Suzhou,Logistics,1.0
+E10684,Valdane CN,Suzhou,Logistics,1.0
+E10685,Valdane CN,Suzhou,Logistics,1.0
+E10686,Valdane CN,Ningbo,Logistics,1.0
+E10687,Valdane CN,Ningbo,Logistics,0.5
+E10688,Valdane CN,Ningbo,Logistics,0.5
+E10689,Valdane CN,Ningbo,Logistics,1.0
+E10690,Valdane CN,Ningbo,Logistics,0.5
+E10691,Valdane CN,Ningbo,Logistics,1.0
+E10692,Valdane IN,Pune,Logistics,1.0
+E10693,Valdane IN,Pune,Logistics,1.0
+E10694,Valdane IN,Pune,Logistics,1.0
+E10695,Valdane IN,Pune,Logistics,1.0
+E10696,Valdane IN,Pune,Logistics,1.0
+E10697,Valdane IN,Pune,Logistics,1.0
+E10698,Valdane IN,Pune,Logistics,1.0
+E10699,Valdane IN,Pune,Logistics,1.0
+E10700,Valdane DE,Mannheim Werk,Technical service,1.0
+E10701,Valdane DE,Mannheim Werk,Technical service,1.0
+E10702,Valdane DE,Mannheim Werk,Technical service,1.0
+E10703,Valdane DE,Mannheim Werk,Technical service,1.0
+E10704,Valdane DE,Mannheim Werk,Technical service,1.0
+E10705,Valdane DE,Mannheim Werk,Technical service,1.0
+E10706,Valdane DE,Mannheim Werk,Technical service,1.0
+E10707,Valdane DE,Mannheim Werk,Technical service,1.0
+E10708,Valdane DE,Mannheim Werk,Technical service,1.0
+E10709,Valdane DE,Mannheim Werk,Technical service,1.0
+E10710,Valdane DE,Mannheim Werk,Technical service,1.0
+E10711,Valdane DE,Mannheim Werk,Technical service,1.0
+E10712,Valdane DE,Mannheim Werk,Technical service,1.0
+E10713,Valdane DE,Mannheim Werk,Technical service,1.0
+E10714,Valdane DE,Mannheim Werk,Technical service,1.0
+E10715,Valdane DE,Mannheim Werk,Technical service,1.0
+E10716,Valdane DE,Mannheim Werk,Technical service,1.0
+E10717,Valdane DE,Mannheim Werk,Technical service,1.0
+E10718,Valdane DE,Mannheim Werk,Technical service,1.0
+E10719,Valdane DE,Mannheim Werk,Technical service,1.0
+E10720,Valdane DE,Mannheim Werk,Technical service,1.0
+E10721,Valdane DE,Mannheim Werk,Technical service,1.0
+E10722,Valdane DE,Mannheim Werk,Technical service,1.0
+E10723,Valdane DE,Mannheim Werk,Technical service,1.0
+E10724,Valdane DE,Mannheim Werk,Technical service,1.0
+E10725,Valdane CZ,Brno,Technical service,1.0
+E10726,Valdane CZ,Brno,Technical service,1.0
+E10727,Valdane CZ,Brno,Technical service,1.0
+E10728,Valdane CZ,Brno,Technical service,1.0
+E10729,Valdane CZ,Brno,Technical service,1.0
+E10730,Valdane CZ,Brno,Technical service,1.0
+E10731,Valdane CZ,Brno,Technical service,1.0
+E10732,Valdane CZ,Brno,Technical service,1.0
+E10733,Valdane CZ,Brno,Technical service,1.0
+E10734,Valdane CZ,Brno,Technical service,1.0
+E10735,Valdane CZ,Brno,Technical service,1.0
+E10736,Valdane CZ,Brno,Technical service,1.0
+E10737,Valdane US,Charlotte,Technical service,1.0
+E10738,Valdane US,Charlotte,Technical service,1.0
+E10739,Valdane US,Charlotte,Technical service,1.0
+E10740,Valdane US,Charlotte,Technical service,1.0
+E10741,Valdane US,Charlotte,Technical service,1.0
+E10742,Valdane US,Charlotte,Technical service,1.0
+E10743,Valdane US,Charlotte,Technical service,1.0
+E10744,Valdane US,Charlotte,Technical service,1.0
+E10745,Valdane US,Charlotte,Technical service,1.0
+E10746,Valdane US,Charlotte,Technical service,1.0
+E10747,Valdane US,Charlotte,Technical service,0.5
+E10748,Valdane US,Charlotte,Technical service,1.0
+E10749,Valdane MX,Queretaro,Technical service,1.0
+E10750,Valdane MX,Queretaro,Technical service,1.0
+E10751,Valdane MX,Queretaro,Technical service,1.0
+E10752,Valdane MX,Queretaro,Technical service,1.0
+E10753,Valdane MX,Queretaro,Technical service,1.0
+E10754,Valdane MX,Queretaro,Technical service,1.0
+E10755,Valdane MX,Queretaro,Technical service,1.0
+E10756,Valdane MX,Queretaro,Technical service,1.0
+E10757,Valdane CN,Suzhou,Technical service,1.0
+E10758,Valdane CN,Suzhou,Technical service,1.0
+E10759,Valdane CN,Suzhou,Technical service,0.5
+E10760,Valdane CN,Suzhou,Technical service,1.0
+E10761,Valdane CN,Suzhou,Technical service,1.0
+E10762,Valdane CN,Suzhou,Technical service,1.0
+E10763,Valdane CN,Suzhou,Technical service,1.0
+E10764,Valdane CN,Suzhou,Technical service,1.0
+E10765,Valdane IN,Chennai,,1.0
+E10766,Valdane IN,Chennai,,1.0
+E10767,Valdane IN,Chennai,,0.5
+E10768,Valdane IN,Chennai,,1.0
+E10769,Valdane IN,Chennai,,1.0
+E10770,Valdane IN,Chennai,,1.0
+E10771,Valdane IN,Chennai,,1.0
+E10772,Valdane IN,Chennai,,1.0
+E10773,Valdane IN,Chennai,,1.0
+E10774,Valdane IN,Chennai,,1.0
+E10775,Valdane IN,Chennai,,1.0
+E10776,Valdane IN,Chennai,,1.0
+E10777,Valdane IN,Chennai,,1.0
+E10778,Valdane IN,Chennai,,1.0
+E10779,Valdane DE,Mannheim Werk,Production,1.0
+E10780,Valdane DE,Mannheim Werk,Production,1.0
+E10781,Valdane DE,Mannheim Werk,Production,1.0
+E10782,Valdane DE,Mannheim Werk,Production,1.0
+E10783,Valdane DE,Mannheim Werk,Production,1.0
+E10784,Valdane DE,Mannheim Werk,Production,1.0
+E10785,Valdane DE,Mannheim Werk,Production,1.0
+E10786,Valdane DE,Mannheim Werk,Production,1.0
+E10787,Valdane DE,Mannheim Werk,Production,1.0
+E10788,Valdane DE,Mannheim Werk,Production,1.0
+E10789,Valdane DE,Mannheim Werk,Production,1.0
+E10790,Valdane DE,Mannheim Werk,Production,1.0
+E10791,Valdane DE,Mannheim Werk,Production,1.0
+E10792,Valdane DE,Mannheim Werk,Production,1.0
+E10793,Valdane DE,Mannheim Werk,Production,1.0
+E10794,Valdane DE,Mannheim Werk,Production,1.0
+E10795,Valdane DE,Mannheim Werk,Production,1.0
+E10796,Valdane DE,Mannheim Werk,Production,1.0
+E10797,Valdane DE,Mannheim Werk,Production,1.0
+E10798,Valdane DE,Mannheim Werk,Production,1.0
+E10799,Valdane DE,Mannheim Werk,Production,1.0
+E10800,Valdane DE,Mannheim Werk,Production,0.5
+E10801,Valdane DE,Mannheim Werk,Production,1.0
+E10802,Valdane DE,Mannheim Werk,Production,0.5
+E10803,Valdane DE,Mannheim Werk,Production,1.0
+E10804,Valdane DE,Mannheim Werk,Production,1.0
+E10805,Valdane DE,Mannheim Werk,Production,1.0
+E10806,Valdane DE,Mannheim Werk,Production,1.0
+E10807,Valdane DE,Mannheim Werk,Production,1.0
+E10808,Valdane DE,Mannheim Werk,Production,1.0
+E10809,Valdane DE,Mannheim Werk,Production,1.0
+E10810,Valdane DE,Mannheim Werk,Production,1.0
+E10811,Valdane DE,Mannheim Werk,Production,1.0
+E10812,Valdane DE,Mannheim Werk,Production,1.0
+E10813,Valdane DE,Mannheim Werk,Production,1.0
+E10814,Valdane DE,Mannheim Werk,Production,1.0
+E10815,Valdane DE,Mannheim Werk,Production,1.0
+E10816,Valdane DE,Mannheim Werk,Production,1.0
+E10817,Valdane DE,Mannheim Werk,Production,1.0
+E10818,Valdane DE,Mannheim Werk,Production,1.0
+E10819,Valdane DE,Mannheim Werk,Production,1.0
+E10820,Valdane DE,Mannheim Werk,Production,1.0
+E10821,Valdane DE,Mannheim Werk,Production,1.0
+E10822,Valdane DE,Mannheim Werk,Production,1.0
+E10823,Valdane DE,Mannheim Werk,Production,1.0
+E10824,Valdane DE,Mannheim Werk,Production,0.5
+E10825,Valdane DE,Mannheim Werk,Production,1.0
+E10826,Valdane DE,Mannheim Werk,Production,1.0
+E10827,Valdane DE,Mannheim Werk,Production,1.0
+E10828,Valdane DE,Mannheim Werk,Production,1.0
+E10829,Valdane DE,Mannheim Werk,Production,1.0
+E10830,Valdane DE,Mannheim Werk,Production,1.0
+E10831,Valdane DE,Mannheim Werk,Production,1.0
+E10832,Valdane DE,Mannheim Werk,Production,1.0
+E10833,Valdane DE,Mannheim Werk,Production,1.0
+E10834,Valdane DE,Mannheim Werk,Production,1.0
+E10835,Valdane DE,Mannheim Werk,Production,1.0
+E10836,Valdane DE,Mannheim Werk,Production,1.0
+E10837,Valdane DE,Mannheim Werk,Production,1.0
+E10838,Valdane DE,Mannheim Werk,Production,1.0
+E10839,Valdane DE,Mannheim Werk,Production,1.0
+E10840,Valdane DE,Mannheim Werk,Production,1.0
+E10841,Valdane DE,Mannheim Werk,Production,1.0
+E10842,Valdane DE,Mannheim Werk,Production,1.0
+E10843,Valdane DE,Mannheim Werk,Production,1.0
+E10844,Valdane DE,Mannheim Werk,Production,1.0
+E10845,Valdane DE,Mannheim Werk,Production,1.0
+E10846,Valdane DE,Mannheim Werk,Production,1.0
+E10847,Valdane DE,Mannheim Werk,Production,1.0
+E10848,Valdane DE,Mannheim Werk,Production,0.5
+E10849,Valdane DE,Mannheim Werk,Production,1.0
+E10850,Valdane DE,Mannheim Werk,Production,1.0
+E10851,Valdane DE,Mannheim Werk,Production,1.0
+E10852,Valdane DE,Mannheim Werk,Production,1.0
+E10853,Valdane DE,Mannheim Werk,Production,1.0
+E10854,Valdane DE,Mannheim Werk,Production,1.0
+E10855,Valdane DE,Mannheim Werk,Production,1.0
+E10856,Valdane DE,Mannheim Werk,Production,1.0
+E10857,Valdane DE,Mannheim Werk,Production,1.0
+E10858,Valdane DE,Mannheim Werk,Production,1.0
+E10859,Valdane DE,Mannheim Werk,Production,1.0
+E10860,Valdane DE,Mannheim Werk,Production,1.0
+E10861,Valdane DE,Mannheim Werk,Production,1.0
+E10862,Valdane DE,Mannheim Werk,Production,1.0
+E10863,Valdane DE,Mannheim Werk,Production,1.0
+E10864,Valdane DE,Mannheim Werk,Production,1.0
+E10865,Valdane DE,Mannheim Werk,Production,1.0
+E10866,Valdane DE,Mannheim Werk,Production,1.0
+E10867,Valdane DE,Mannheim Werk,Production,1.0
+E10868,Valdane DE,Mannheim Werk,Production,1.0
+E10869,Valdane DE,Mannheim Werk,Production,1.0
+E10870,Valdane DE,Mannheim Werk,Production,1.0
+E10871,Valdane DE,Mannheim Werk,Production,1.0
+E10872,Valdane DE,Mannheim Werk,Production,1.0
+E10873,Valdane DE,Mannheim Werk,Production,1.0
+E10874,Valdane DE,Mannheim Werk,Production,0.5
+E10875,Valdane DE,Mannheim Werk,Production,1.0
+E10876,Valdane DE,Mannheim Werk,Production,0.5
+E10877,Valdane DE,Mannheim Werk,Production,1.0
+E10878,Valdane DE,Mannheim Werk,Production,1.0
+E10879,Valdane DE,Mannheim Werk,Production,1.0
+E10880,Valdane DE,Mannheim Werk,Production,1.0
+E10881,Valdane DE,Mannheim Werk,Production,1.0
+E10882,Valdane DE,Mannheim Werk,Production,1.0
+E10883,Valdane DE,Mannheim Werk,Production,1.0
+E10884,Valdane DE,Mannheim Werk,Production,1.0
+E10885,Valdane DE,Mannheim Werk,Production,1.0
+E10886,Valdane DE,Mannheim Werk,Production,1.0
+E10887,Valdane DE,Mannheim Werk,Production,0.5
+E10888,Valdane DE,Mannheim Werk,Production,1.0
+E10889,Valdane DE,Mannheim Werk,Production,1.0
+E10890,Valdane DE,Mannheim Werk,Production,1.0
+E10891,Valdane DE,Mannheim Werk,Production,1.0
+E10892,Valdane DE,Mannheim Werk,Production,1.0
+E10893,Valdane DE,Mannheim Werk,Production,1.0
+E10894,Valdane DE,Mannheim Werk,Production,1.0
+E10895,Valdane DE,Mannheim Werk,Production,1.0
+E10896,Valdane DE,Mannheim Werk,Production,1.0
+E10897,Valdane DE,Mannheim Werk,Production,1.0
+E10898,Valdane DE,Mannheim Werk,Production,1.0
+E10899,Valdane DE,Mannheim Werk,Production,0.5
+E10900,Valdane DE,Mannheim Werk,Production,1.0
+E10901,Valdane DE,Mannheim Werk,Production,1.0
+E10902,Valdane DE,Mannheim Werk,Production,1.0
+E10903,Valdane DE,Mannheim Werk,Production,1.0
+E10904,Valdane DE,Mannheim Werk,Production,1.0
+E10905,Valdane DE,Mannheim Werk,Production,1.0
+E10906,Valdane DE,Mannheim Werk,Production,1.0
+E10907,Valdane DE,Mannheim Werk,Production,0.5
+E10908,Valdane DE,Mannheim Werk,Production,1.0
+E10909,Valdane DE,Mannheim Werk,Production,0.5
+E10910,Valdane DE,Mannheim Werk,Production,1.0
+E10911,Valdane DE,Mannheim Werk,Production,1.0
+E10912,Valdane DE,Mannheim Werk,Production,1.0
+E10913,Valdane DE,Mannheim Werk,Production,1.0
+E10914,Valdane DE,Mannheim Werk,Production,1.0
+E10915,Valdane DE,Mannheim Werk,Production,1.0
+E10916,Valdane DE,Mannheim Werk,Production,1.0
+E10917,Valdane DE,Mannheim Werk,Production,0.5
+E10918,Valdane DE,Mannheim Werk,Production,1.0
+E10919,Valdane DE,Mannheim Werk,Production,1.0
+E10920,Valdane DE,Mannheim Werk,Production,1.0
+E10921,Valdane DE,Mannheim Werk,Production,1.0
+E10922,Valdane DE,Mannheim Werk,Production,1.0
+E10923,Valdane DE,Mannheim Werk,Production,1.0
+E10924,Valdane DE,Mannheim Werk,Production,1.0
+E10925,Valdane DE,Mannheim Werk,Production,1.0
+E10926,Valdane DE,Mannheim Werk,Production,1.0
+E10927,Valdane DE,Mannheim Werk,Production,0.5
+E10928,Valdane DE,Mannheim Werk,Production,0.5
+E10929,Valdane DE,Mannheim Werk,Production,1.0
+E10930,Valdane DE,Mannheim Werk,Production,1.0
+E10931,Valdane DE,Mannheim Werk,Production,1.0
+E10932,Valdane DE,Mannheim Werk,Production,1.0
+E10933,Valdane DE,Mannheim Werk,Production,1.0
+E10934,Valdane DE,Mannheim Werk,Production,1.0
+E10935,Valdane DE,Mannheim Werk,Production,1.0
+E10936,Valdane DE,Mannheim Werk,Production,1.0
+E10937,Valdane DE,Mannheim Werk,Production,1.0
+E10938,Valdane DE,Mannheim Werk,Production,1.0
+E10939,Valdane DE,Mannheim Werk,Production,1.0
+E10940,Valdane DE,Mannheim Werk,Production,1.0
+E10941,Valdane DE,Mannheim Werk,Production,1.0
+E10942,Valdane DE,Mannheim Werk,Production,1.0
+E10943,Valdane DE,Mannheim Werk,Production,1.0
+E10944,Valdane DE,Mannheim Werk,Production,1.0
+E10945,Valdane DE,Mannheim Werk,Production,1.0
+E10946,Valdane DE,Mannheim Werk,Production,1.0
+E10947,Valdane DE,Mannheim Werk,Production,1.0
+E10948,Valdane DE,Mannheim Werk,Production,1.0
+E10949,Valdane DE,Mannheim Werk,Production,1.0
+E10950,Valdane DE,Mannheim Werk,Production,1.0
+E10951,Valdane DE,Mannheim Werk,Production,1.0
+E10952,Valdane DE,Mannheim Werk,Production,1.0
+E10953,Valdane DE,Mannheim Werk,Production,1.0
+E10954,Valdane DE,Mannheim Werk,Production,1.0
+E10955,Valdane DE,Mannheim Werk,Production,1.0
+E10956,Valdane DE,Mannheim Werk,Production,1.0
+E10957,Valdane DE,Mannheim Werk,Production,0.5
+E10958,Valdane DE,Mannheim Werk,Production,1.0
+E10959,Valdane DE,Mannheim Werk,Production,1.0
+E10960,Valdane DE,Mannheim Werk,Production,1.0
+E10961,Valdane DE,Mannheim Werk,Production,1.0
+E10962,Valdane DE,Mannheim Werk,Production,1.0
+E10963,Valdane DE,Mannheim Werk,Production,1.0
+E10964,Valdane DE,Mannheim Werk,Production,1.0
+E10965,Valdane DE,Mannheim Werk,Production,1.0
+E10966,Valdane DE,Mannheim Werk,Production,1.0
+E10967,Valdane DE,Pforzheim,Production,1.0
+E10968,Valdane DE,Pforzheim,Production,1.0
+E10969,Valdane DE,Pforzheim,Production,1.0
+E10970,Valdane DE,Pforzheim,Production,1.0
+E10971,Valdane DE,Pforzheim,Production,1.0
+E10972,Valdane DE,Pforzheim,Production,1.0
+E10973,Valdane DE,Pforzheim,Production,1.0
+E10974,Valdane DE,Pforzheim,Production,1.0
+E10975,Valdane DE,Pforzheim,Production,0.5
+E10976,Valdane DE,Pforzheim,Production,1.0
+E10977,Valdane DE,Pforzheim,Production,1.0
+E10978,Valdane DE,Pforzheim,Production,1.0
+E10979,Valdane DE,Pforzheim,Production,1.0
+E10980,Valdane DE,Pforzheim,Production,1.0
+E10981,Valdane DE,Pforzheim,Production,1.0
+E10982,Valdane DE,Pforzheim,Production,1.0
+E10983,Valdane DE,Pforzheim,Production,1.0
+E10984,Valdane DE,Pforzheim,Production,0.5
+E10985,Valdane DE,Pforzheim,Production,1.0
+E10986,Valdane DE,Pforzheim,Production,1.0
+E10987,Valdane DE,Pforzheim,Production,1.0
+E10988,Valdane DE,Pforzheim,Production,1.0
+E10989,Valdane DE,Pforzheim,Production,1.0
+E10990,Valdane DE,Pforzheim,Production,1.0
+E10991,Valdane DE,Pforzheim,Production,1.0
+E10992,Valdane DE,Pforzheim,Production,1.0
+E10993,Valdane DE,Pforzheim,Production,1.0
+E10994,Valdane DE,Pforzheim,Production,1.0
+E10995,Valdane DE,Pforzheim,Production,1.0
+E10996,Valdane DE,Pforzheim,Production,1.0
+E10997,Valdane DE,Pforzheim,Production,1.0
+E10998,Valdane DE,Pforzheim,Production,1.0
+E10999,Valdane DE,Pforzheim,Production,1.0
+E11000,Valdane DE,Pforzheim,Production,1.0
+E11001,Valdane DE,Pforzheim,Production,1.0
+E11002,Valdane DE,Pforzheim,Production,1.0
+E11003,Valdane DE,Pforzheim,Production,1.0
+E11004,Valdane DE,Pforzheim,Production,1.0
+E11005,Valdane DE,Pforzheim,Production,1.0
+E11006,Valdane DE,Pforzheim,Production,1.0
+E11007,Valdane DE,Pforzheim,Production,1.0
+E11008,Valdane DE,Pforzheim,Production,1.0
+E11009,Valdane DE,Pforzheim,Production,1.0
+E11010,Valdane DE,Pforzheim,Production,0.5
+E11011,Valdane DE,Pforzheim,Production,1.0
+E11012,Valdane DE,Pforzheim,Production,1.0
+E11013,Valdane DE,Pforzheim,Production,0.5
+E11014,Valdane DE,Pforzheim,Production,1.0
+E11015,Valdane DE,Pforzheim,Production,1.0
+E11016,Valdane DE,Pforzheim,Production,1.0
+E11017,Valdane DE,Pforzheim,Production,1.0
+E11018,Valdane DE,Pforzheim,Production,1.0
+E11019,Valdane DE,Pforzheim,Production,1.0
+E11020,Valdane DE,Pforzheim,Production,1.0
+E11021,Valdane DE,Pforzheim,Production,1.0
+E11022,Valdane DE,Pforzheim,Production,1.0
+E11023,Valdane DE,Pforzheim,Production,1.0
+E11024,Valdane DE,Pforzheim,Production,1.0
+E11025,Valdane DE,Pforzheim,Production,1.0
+E11026,Valdane DE,Pforzheim,Production,1.0
+E11027,Valdane DE,Pforzheim,Production,1.0
+E11028,Valdane DE,Pforzheim,Production,1.0
+E11029,Valdane DE,Pforzheim,Production,0.5
+E11030,Valdane DE,Pforzheim,Production,1.0
+E11031,Valdane DE,Pforzheim,Production,1.0
+E11032,Valdane DE,Pforzheim,Production,1.0
+E11033,Valdane DE,Pforzheim,Production,1.0
+E11034,Valdane DE,Pforzheim,Production,1.0
+E11035,Valdane DE,Pforzheim,Production,1.0
+E11036,Valdane DE,Pforzheim,Production,1.0
+E11037,Valdane DE,Pforzheim,Production,1.0
+E11038,Valdane DE,Pforzheim,Production,1.0
+E11039,Valdane DE,Pforzheim,Production,1.0
+E11040,Valdane DE,Pforzheim,Production,1.0
+E11041,Valdane DE,Pforzheim,Production,1.0
+E11042,Valdane DE,Pforzheim,Production,1.0
+E11043,Valdane DE,Pforzheim,Production,1.0
+E11044,Valdane DE,Pforzheim,Production,1.0
+E11045,Valdane DE,Pforzheim,Production,1.0
+E11046,Valdane DE,Pforzheim,Production,1.0
+E11047,Valdane DE,Pforzheim,Production,1.0
+E11048,Valdane DE,Pforzheim,Production,1.0
+E11049,Valdane DE,Pforzheim,Production,1.0
+E11050,Valdane DE,Pforzheim,Production,1.0
+E11051,Valdane DE,Pforzheim,Production,1.0
+E11052,Valdane DE,Pforzheim,Production,1.0
+E11053,Valdane DE,Pforzheim,Production,1.0
+E11054,Valdane DE,Pforzheim,Production,1.0
+E11055,Valdane DE,Pforzheim,Production,1.0
+E11056,Valdane DE,Pforzheim,Production,1.0
+E11057,Valdane DE,Pforzheim,Production,0.5
+E11058,Valdane DE,Pforzheim,Production,1.0
+E11059,Valdane DE,Pforzheim,Production,1.0
+E11060,Valdane DE,Pforzheim,Production,1.0
+E11061,Valdane DE,Pforzheim,Production,1.0
+E11062,Valdane DE,Pforzheim,Production,0.5
+E11063,Valdane DE,Pforzheim,Production,1.0
+E11064,Valdane DE,Pforzheim,Production,1.0
+E11065,Valdane DE,Pforzheim,Production,1.0
+E11066,Valdane DE,Pforzheim,Production,1.0
+E11067,Valdane DE,Pforzheim,Production,1.0
+E11068,Valdane DE,Pforzheim,Production,1.0
+E11069,Valdane DE,Pforzheim,Production,1.0
+E11070,Valdane DE,Pforzheim,Production,1.0
+E11071,Valdane DE,Pforzheim,Production,1.0
+E11072,Valdane DE,Pforzheim,Production,1.0
+E11073,Valdane DE,Pforzheim,Production,1.0
+E11074,Valdane DE,Pforzheim,Production,1.0
+E11075,Valdane DE,Pforzheim,Production,1.0
+E11076,Valdane DE,Pforzheim,Production,0.5
+E11077,Valdane DE,Pforzheim,Production,1.0
+E11078,Valdane DE,Pforzheim,Production,1.0
+E11079,Valdane DE,Pforzheim,Production,1.0
+E11080,Valdane DE,Pforzheim,Production,1.0
+E11081,Valdane DE,Pforzheim,Production,1.0
+E11082,Valdane DE,Pforzheim,Production,1.0
+E11083,Valdane DE,Pforzheim,Production,0.5
+E11084,Valdane DE,Pforzheim,Production,1.0
+E11085,Valdane DE,Pforzheim,Production,1.0
+E11086,Valdane DE,Pforzheim,Production,1.0
+E11087,Valdane DE,Kassel,Production,1.0
+E11088,Valdane DE,Kassel,Production,1.0
+E11089,Valdane DE,Kassel,Production,1.0
+E11090,Valdane DE,Kassel,Production,1.0
+E11091,Valdane DE,Kassel,Production,1.0
+E11092,Valdane DE,Kassel,Production,1.0
+E11093,Valdane DE,Kassel,Production,1.0
+E11094,Valdane DE,Kassel,Production,1.0
+E11095,Valdane DE,Kassel,Production,1.0
+E11096,Valdane DE,Kassel,Production,1.0
+E11097,Valdane DE,Kassel,Production,1.0
+E11098,Valdane DE,Kassel,Production,1.0
+E11099,Valdane DE,Kassel,Production,1.0
+E11100,Valdane DE,Kassel,Production,1.0
+E11101,Valdane DE,Kassel,Production,1.0
+E11102,Valdane DE,Kassel,Production,1.0
+E11103,Valdane DE,Kassel,Production,1.0
+E11104,Valdane DE,Kassel,Production,1.0
+E11105,Valdane DE,Kassel,Production,1.0
+E11106,Valdane DE,Kassel,Production,1.0
+E11107,Valdane DE,Kassel,Production,1.0
+E11108,Valdane DE,Kassel,Production,1.0
+E11109,Valdane DE,Kassel,Production,1.0
+E11110,Valdane DE,Kassel,Production,1.0
+E11111,Valdane DE,Kassel,Production,0.5
+E11112,Valdane DE,Kassel,Production,1.0
+E11113,Valdane DE,Kassel,Production,0.5
+E11114,Valdane DE,Kassel,Production,1.0
+E11115,Valdane DE,Kassel,Production,1.0
+E11116,Valdane DE,Kassel,Production,1.0
+E11117,Valdane DE,Kassel,Production,1.0
+E11118,Valdane DE,Kassel,Production,1.0
+E11119,Valdane DE,Kassel,Production,1.0
+E11120,Valdane DE,Kassel,Production,1.0
+E11121,Valdane DE,Kassel,Production,1.0
+E11122,Valdane DE,Kassel,Production,1.0
+E11123,Valdane DE,Kassel,Production,1.0
+E11124,Valdane DE,Kassel,Production,1.0
+E11125,Valdane DE,Kassel,Production,1.0
+E11126,Valdane DE,Kassel,Production,1.0
+E11127,Valdane DE,Kassel,Production,1.0
+E11128,Valdane DE,Kassel,Production,1.0
+E11129,Valdane DE,Kassel,Production,1.0
+E11130,Valdane DE,Kassel,Production,1.0
+E11131,Valdane DE,Kassel,Production,1.0
+E11132,Valdane DE,Kassel,Production,1.0
+E11133,Valdane DE,Kassel,Production,1.0
+E11134,Valdane DE,Kassel,Production,1.0
+E11135,Valdane DE,Kassel,Production,1.0
+E11136,Valdane DE,Kassel,Production,1.0
+E11137,Valdane DE,Kassel,Production,1.0
+E11138,Valdane DE,Kassel,Production,1.0
+E11139,Valdane DE,Kassel,Production,1.0
+E11140,Valdane DE,Kassel,Production,1.0
+E11141,Valdane DE,Kassel,Production,1.0
+E11142,Valdane CZ,Brno,Production,1.0
+E11143,Valdane CZ,Brno,Production,1.0
+E11144,Valdane CZ,Brno,Production,1.0
+E11145,Valdane CZ,Brno,Production,1.0
+E11146,Valdane CZ,Brno,Production,1.0
+E11147,Valdane CZ,Brno,Production,1.0
+E11148,Valdane CZ,Brno,Production,1.0
+E11149,Valdane CZ,Brno,Production,1.0
+E11150,Valdane CZ,Brno,Production,1.0
+E11151,Valdane CZ,Brno,Production,1.0
+E11152,Valdane CZ,Brno,Production,1.0
+E11153,Valdane CZ,Brno,Production,1.0
+E11154,Valdane CZ,Brno,Production,1.0
+E11155,Valdane CZ,Brno,Production,1.0
+E11156,Valdane CZ,Brno,Production,1.0
+E11157,Valdane CZ,Brno,Production,1.0
+E11158,Valdane CZ,Brno,Production,1.0
+E11159,Valdane CZ,Brno,Production,1.0
+E11160,Valdane CZ,Brno,Production,1.0
+E11161,Valdane CZ,Brno,Production,1.0
+E11162,Valdane CZ,Brno,Production,1.0
+E11163,Valdane CZ,Brno,Production,1.0
+E11164,Valdane CZ,Brno,Production,1.0
+E11165,Valdane CZ,Brno,Production,1.0
+E11166,Valdane CZ,Brno,Production,1.0
+E11167,Valdane CZ,Brno,Production,1.0
+E11168,Valdane CZ,Brno,Production,1.0
+E11169,Valdane CZ,Brno,Production,1.0
+E11170,Valdane CZ,Brno,Production,1.0
+E11171,Valdane CZ,Brno,Production,1.0
+E11172,Valdane CZ,Brno,Production,1.0
+E11173,Valdane CZ,Brno,Production,1.0
+E11174,Valdane CZ,Brno,Production,1.0
+E11175,Valdane CZ,Brno,Production,1.0
+E11176,Valdane CZ,Brno,Production,0.5
+E11177,Valdane CZ,Brno,Production,1.0
+E11178,Valdane CZ,Brno,Production,1.0
+E11179,Valdane CZ,Brno,Production,1.0
+E11180,Valdane CZ,Brno,Production,1.0
+E11181,Valdane CZ,Brno,Production,1.0
+E11182,Valdane CZ,Brno,Production,1.0
+E11183,Valdane CZ,Brno,Production,1.0
+E11184,Valdane CZ,Brno,Production,1.0
+E11185,Valdane CZ,Brno,Production,1.0
+E11186,Valdane CZ,Brno,Production,1.0
+E11187,Valdane CZ,Brno,Production,1.0
+E11188,Valdane CZ,Brno,Production,1.0
+E11189,Valdane CZ,Brno,Production,1.0
+E11190,Valdane CZ,Brno,Production,1.0
+E11191,Valdane CZ,Brno,Production,1.0
+E11192,Valdane CZ,Brno,Production,1.0
+E11193,Valdane CZ,Brno,Production,1.0
+E11194,Valdane CZ,Brno,Production,1.0
+E11195,Valdane CZ,Brno,Production,1.0
+E11196,Valdane CZ,Brno,Production,1.0
+E11197,Valdane CZ,Brno,Production,1.0
+E11198,Valdane CZ,Brno,Production,1.0
+E11199,Valdane CZ,Brno,Production,1.0
+E11200,Valdane CZ,Brno,Production,1.0
+E11201,Valdane CZ,Brno,Production,1.0
+E11202,Valdane CZ,Brno,Production,1.0
+E11203,Valdane CZ,Brno,Production,1.0
+E11204,Valdane CZ,Brno,Production,1.0
+E11205,Valdane CZ,Brno,Production,1.0
+E11206,Valdane CZ,Brno,Production,1.0
+E11207,Valdane CZ,Brno,Production,0.5
+E11208,Valdane CZ,Brno,Production,1.0
+E11209,Valdane CZ,Brno,Production,1.0
+E11210,Valdane CZ,Brno,Production,1.0
+E11211,Valdane CZ,Brno,Production,0.5
+E11212,Valdane CZ,Brno,Production,1.0
+E11213,Valdane CZ,Brno,Production,1.0
+E11214,Valdane CZ,Brno,Production,1.0
+E11215,Valdane CZ,Brno,Production,0.5
+E11216,Valdane CZ,Brno,Production,1.0
+E11217,Valdane CZ,Brno,Production,1.0
+E11218,Valdane CZ,Brno,Production,1.0
+E11219,Valdane CZ,Brno,Production,1.0
+E11220,Valdane CZ,Brno,Production,1.0
+E11221,Valdane CZ,Brno,Production,1.0
+E11222,Valdane CZ,Brno,Production,1.0
+E11223,Valdane CZ,Brno,Production,1.0
+E11224,Valdane CZ,Brno,Production,1.0
+E11225,Valdane CZ,Brno,Production,1.0
+E11226,Valdane CZ,Brno,Production,1.0
+E11227,Valdane CZ,Brno,Production,1.0
+E11228,Valdane CZ,Brno,Production,1.0
+E11229,Valdane CZ,Brno,Production,1.0
+E11230,Valdane CZ,Brno,Production,1.0
+E11231,Valdane CZ,Brno,Production,1.0
+E11232,Valdane CZ,Brno,Production,1.0
+E11233,Valdane CZ,Brno,Production,1.0
+E11234,Valdane CZ,Brno,Production,1.0
+E11235,Valdane CZ,Brno,Production,1.0
+E11236,Valdane CZ,Brno,Production,1.0
+E11237,Valdane CZ,Brno,Production,1.0
+E11238,Valdane CZ,Brno,Production,1.0
+E11239,Valdane CZ,Brno,Production,1.0
+E11240,Valdane CZ,Brno,Production,1.0
+E11241,Valdane CZ,Brno,Production,1.0
+E11242,Valdane CZ,Brno,Production,1.0
+E11243,Valdane CZ,Brno,Production,1.0
+E11244,Valdane CZ,Brno,Production,1.0
+E11245,Valdane CZ,Brno,Production,1.0
+E11246,Valdane CZ,Brno,Production,1.0
+E11247,Valdane CZ,Brno,Production,1.0
+E11248,Valdane CZ,Brno,Production,1.0
+E11249,Valdane CZ,Brno,Production,1.0
+E11250,Valdane CZ,Brno,Production,1.0
+E11251,Valdane CZ,Brno,Production,1.0
+E11252,Valdane CZ,Brno,Production,0.5
+E11253,Valdane CZ,Brno,Production,1.0
+E11254,Valdane CZ,Brno,Production,1.0
+E11255,Valdane CZ,Brno,Production,1.0
+E11256,Valdane CZ,Brno,Production,1.0
+E11257,Valdane CZ,Brno,Production,1.0
+E11258,Valdane CZ,Brno,Production,1.0
+E11259,Valdane CZ,Brno,Production,0.5
+E11260,Valdane CZ,Brno,Production,1.0
+E11261,Valdane CZ,Brno,Production,1.0
+E11262,Valdane CZ,Brno,Production,1.0
+E11263,Valdane CZ,Brno,Production,0.5
+E11264,Valdane CZ,Brno,Production,1.0
+E11265,Valdane CZ,Brno,Production,1.0
+E11266,Valdane CZ,Brno,Production,1.0
+E11267,Valdane CZ,Brno,Production,1.0
+E11268,Valdane CZ,Brno,Production,1.0
+E11269,Valdane CZ,Brno,Production,1.0
+E11270,Valdane CZ,Brno,Production,1.0
+E11271,Valdane CZ,Brno,Production,1.0
+E11272,Valdane CZ,Brno,Production,1.0
+E11273,Valdane CZ,Brno,Production,1.0
+E11274,Valdane CZ,Brno,Production,1.0
+E11275,Valdane CZ,Brno,Production,1.0
+E11276,Valdane CZ,Brno,Production,1.0
+E11277,Valdane CZ,Brno,Production,1.0
+E11278,Valdane CZ,Brno,Production,1.0
+E11279,Valdane CZ,Brno,Production,1.0
+E11280,Valdane CZ,Brno,Production,1.0
+E11281,Valdane CZ,Brno,Production,1.0
+E11282,Valdane CZ,Brno,Production,1.0
+E11283,Valdane CZ,Brno,Production,1.0
+E11284,Valdane CZ,Brno,Production,1.0
+E11285,Valdane CZ,Brno,Production,1.0
+E11286,Valdane CZ,Brno,Production,1.0
+E11287,Valdane CZ,Brno,Production,1.0
+E11288,Valdane CZ,Brno,Production,1.0
+E11289,Valdane CZ,Brno,Production,1.0
+E11290,Valdane CZ,Brno,Production,1.0
+E11291,Valdane CZ,Brno,Production,1.0
+E11292,Valdane CZ,Brno,Production,1.0
+E11293,Valdane CZ,Brno,Production,1.0
+E11294,Valdane CZ,Brno,Production,1.0
+E11295,Valdane CZ,Brno,Production,1.0
+E11296,Valdane CZ,Brno,Production,1.0
+E11297,Valdane CZ,Brno,Production,1.0
+E11298,Valdane CZ,Brno,Production,1.0
+E11299,Valdane CZ,Brno,Production,1.0
+E11300,Valdane CZ,Brno,Production,1.0
+E11301,Valdane CZ,Brno,Production,1.0
+E11302,Valdane CZ,Brno,Production,1.0
+E11303,Valdane CZ,Brno,Production,1.0
+E11304,Valdane CZ,Brno,Production,1.0
+E11305,Valdane CZ,Brno,Production,1.0
+E11306,Valdane CZ,Brno,Production,1.0
+E11307,Valdane CZ,Brno,Production,1.0
+E11308,Valdane CZ,Brno,Production,1.0
+E11309,Valdane CZ,Brno,Production,1.0
+E11310,Valdane CZ,Brno,Production,1.0
+E11311,Valdane CZ,Brno,Production,1.0
+E11312,Valdane CZ,Brno,Production,1.0
+E11313,Valdane CZ,Brno,Production,0.5
+E11314,Valdane CZ,Brno,Production,1.0
+E11315,Valdane CZ,Brno,Production,1.0
+E11316,Valdane CZ,Brno,Production,1.0
+E11317,Valdane CZ,Brno,Production,1.0
+E11318,Valdane CZ,Brno,Production,1.0
+E11319,Valdane CZ,Brno,Production,1.0
+E11320,Valdane CZ,Brno,Production,1.0
+E11321,Valdane CZ,Brno,Production,1.0
+E11322,Valdane CZ,Brno,Production,1.0
+E11323,Valdane CZ,Brno,Production,1.0
+E11324,Valdane CZ,Brno,Production,1.0
+E11325,Valdane CZ,Brno,Production,1.0
+E11326,Valdane CZ,Brno,Production,1.0
+E11327,Valdane CZ,Ostrava,Production,1.0
+E11328,Valdane CZ,Ostrava,Production,1.0
+E11329,Valdane CZ,Ostrava,Production,0.5
+E11330,Valdane CZ,Ostrava,Production,1.0
+E11331,Valdane CZ,Ostrava,Production,1.0
+E11332,Valdane CZ,Ostrava,Production,1.0
+E11333,Valdane CZ,Ostrava,Production,1.0
+E11334,Valdane CZ,Ostrava,Production,1.0
+E11335,Valdane CZ,Ostrava,Production,1.0
+E11336,Valdane CZ,Ostrava,Production,1.0
+E11337,Valdane CZ,Ostrava,Production,1.0
+E11338,Valdane CZ,Ostrava,Production,1.0
+E11339,Valdane CZ,Ostrava,Production,1.0
+E11340,Valdane CZ,Ostrava,Production,1.0
+E11341,Valdane CZ,Ostrava,Production,1.0
+E11342,Valdane CZ,Ostrava,Production,1.0
+E11343,Valdane CZ,Ostrava,Production,1.0
+E11344,Valdane CZ,Ostrava,Production,1.0
+E11345,Valdane CZ,Ostrava,Production,1.0
+E11346,Valdane CZ,Ostrava,Production,1.0
+E11347,Valdane CZ,Ostrava,Production,1.0
+E11348,Valdane CZ,Ostrava,Production,1.0
+E11349,Valdane CZ,Ostrava,Production,1.0
+E11350,Valdane CZ,Ostrava,Production,0.5
+E11351,Valdane CZ,Ostrava,Production,1.0
+E11352,Valdane CZ,Ostrava,Production,1.0
+E11353,Valdane CZ,Ostrava,Production,1.0
+E11354,Valdane CZ,Ostrava,Production,1.0
+E11355,Valdane CZ,Ostrava,Production,1.0
+E11356,Valdane CZ,Ostrava,Production,1.0
+E11357,Valdane CZ,Ostrava,Production,1.0
+E11358,Valdane CZ,Ostrava,Production,1.0
+E11359,Valdane CZ,Ostrava,Production,1.0
+E11360,Valdane CZ,Ostrava,Production,1.0
+E11361,Valdane CZ,Ostrava,Production,1.0
+E11362,Valdane CZ,Ostrava,Production,1.0
+E11363,Valdane CZ,Ostrava,Production,1.0
+E11364,Valdane CZ,Ostrava,Production,1.0
+E11365,Valdane CZ,Ostrava,Production,1.0
+E11366,Valdane CZ,Ostrava,Production,1.0
+E11367,Valdane CZ,Ostrava,Production,1.0
+E11368,Valdane CZ,Ostrava,Production,1.0
+E11369,Valdane CZ,Ostrava,Production,1.0
+E11370,Valdane CZ,Ostrava,Production,0.5
+E11371,Valdane CZ,Ostrava,Production,1.0
+E11372,Valdane CZ,Ostrava,Production,1.0
+E11373,Valdane CZ,Ostrava,Production,1.0
+E11374,Valdane CZ,Ostrava,Production,1.0
+E11375,Valdane CZ,Ostrava,Production,1.0
+E11376,Valdane CZ,Ostrava,Production,1.0
+E11377,Valdane CZ,Ostrava,Production,1.0
+E11378,Valdane CZ,Ostrava,Production,0.5
+E11379,Valdane CZ,Ostrava,Production,1.0
+E11380,Valdane CZ,Ostrava,Production,1.0
+E11381,Valdane CZ,Ostrava,Production,1.0
+E11382,Valdane CZ,Ostrava,Production,0.5
+E11383,Valdane CZ,Ostrava,Production,1.0
+E11384,Valdane CZ,Ostrava,Production,1.0
+E11385,Valdane CZ,Ostrava,Production,1.0
+E11386,Valdane CZ,Ostrava,Production,1.0
+E11387,Valdane CZ,Ostrava,Production,1.0
+E11388,Valdane CZ,Ostrava,Production,1.0
+E11389,Valdane CZ,Ostrava,Production,1.0
+E11390,Valdane CZ,Ostrava,Production,1.0
+E11391,Valdane CZ,Ostrava,Production,1.0
+E11392,Valdane CZ,Ostrava,Production,1.0
+E11393,Valdane CZ,Ostrava,Production,1.0
+E11394,Valdane CZ,Ostrava,Production,1.0
+E11395,Valdane CZ,Ostrava,Production,1.0
+E11396,Valdane CZ,Ostrava,Production,0.5
+E11397,Valdane CZ,Ostrava,Production,1.0
+E11398,Valdane CZ,Ostrava,Production,1.0
+E11399,Valdane CZ,Ostrava,Production,0.5
+E11400,Valdane CZ,Ostrava,Production,1.0
+E11401,Valdane CZ,Ostrava,Production,1.0
+E11402,Valdane CZ,Ostrava,Production,1.0
+E11403,Valdane CZ,Ostrava,Production,1.0
+E11404,Valdane CZ,Ostrava,Production,1.0
+E11405,Valdane CZ,Ostrava,Production,1.0
+E11406,Valdane CZ,Ostrava,Production,1.0
+E11407,Valdane CZ,Ostrava,Production,0.5
+E11408,Valdane CZ,Ostrava,Production,1.0
+E11409,Valdane CZ,Ostrava,Production,1.0
+E11410,Valdane CZ,Ostrava,Production,1.0
+E11411,Valdane CZ,Ostrava,Production,1.0
+E11412,Valdane CZ,Ostrava,Production,1.0
+E11413,Valdane CZ,Ostrava,Production,0.5
+E11414,Valdane CZ,Ostrava,Production,1.0
+E11415,Valdane CZ,Ostrava,Production,1.0
+E11416,Valdane CZ,Ostrava,Production,1.0
+E11417,Valdane CZ,Ostrava,Production,1.0
+E11418,Valdane CZ,Ostrava,Production,1.0
+E11419,Valdane CZ,Ostrava,Production,1.0
+E11420,Valdane CZ,Ostrava,Production,1.0
+E11421,Valdane CZ,Ostrava,Production,1.0
+E11422,Valdane CZ,Ostrava,Production,1.0
+E11423,Valdane CZ,Ostrava,Production,1.0
+E11424,Valdane CZ,Ostrava,Production,1.0
+E11425,Valdane CZ,Ostrava,Production,1.0
+E11426,Valdane CZ,Ostrava,Production,1.0
+E11427,Valdane CZ,Ostrava,Production,1.0
+E11428,Valdane CZ,Ostrava,Production,1.0
+E11429,Valdane CZ,Ostrava,Production,0.5
+E11430,Valdane CZ,Ostrava,Production,1.0
+E11431,Valdane CZ,Ostrava,Production,1.0
+E11432,Valdane CZ,Ostrava,Production,1.0
+E11433,Valdane CZ,Ostrava,Production,1.0
+E11434,Valdane CZ,Ostrava,Production,1.0
+E11435,Valdane CZ,Ostrava,Production,1.0
+E11436,Valdane CZ,Ostrava,Production,1.0
+E11437,Valdane US,Charlotte,Production,1.0
+E11438,Valdane US,Charlotte,Production,1.0
+E11439,Valdane US,Charlotte,Production,1.0
+E11440,Valdane US,Charlotte,Production,1.0
+E11441,Valdane US,Charlotte,Production,1.0
+E11442,Valdane US,Charlotte,Production,1.0
+E11443,Valdane US,Charlotte,Production,1.0
+E11444,Valdane US,Charlotte,Production,1.0
+E11445,Valdane US,Charlotte,Production,1.0
+E11446,Valdane US,Charlotte,Production,1.0
+E11447,Valdane US,Charlotte,Production,1.0
+E11448,Valdane US,Charlotte,Production,1.0
+E11449,Valdane US,Charlotte,Production,1.0
+E11450,Valdane US,Charlotte,Production,1.0
+E11451,Valdane US,Charlotte,Production,1.0
+E11452,Valdane US,Charlotte,Production,1.0
+E11453,Valdane US,Charlotte,Production,1.0
+E11454,Valdane US,Charlotte,Production,1.0
+E11455,Valdane US,Charlotte,Production,1.0
+E11456,Valdane US,Charlotte,Production,1.0
+E11457,Valdane US,Charlotte,Production,0.5
+E11458,Valdane US,Charlotte,Production,1.0
+E11459,Valdane US,Charlotte,Production,1.0
+E11460,Valdane US,Charlotte,Production,1.0
+E11461,Valdane US,Charlotte,Production,1.0
+E11462,Valdane US,Charlotte,Production,1.0
+E11463,Valdane US,Charlotte,Production,1.0
+E11464,Valdane US,Charlotte,Production,1.0
+E11465,Valdane US,Charlotte,Production,1.0
+E11466,Valdane US,Charlotte,Production,1.0
+E11467,Valdane US,Charlotte,Production,1.0
+E11468,Valdane US,Charlotte,Production,1.0
+E11469,Valdane US,Charlotte,Production,1.0
+E11470,Valdane US,Charlotte,Production,1.0
+E11471,Valdane US,Charlotte,Production,1.0
+E11472,Valdane US,Charlotte,Production,1.0
+E11473,Valdane US,Charlotte,Production,1.0
+E11474,Valdane US,Charlotte,Production,1.0
+E11475,Valdane US,Charlotte,Production,1.0
+E11476,Valdane US,Charlotte,Production,1.0
+E11477,Valdane US,Charlotte,Production,1.0
+E11478,Valdane US,Charlotte,Production,1.0
+E11479,Valdane US,Charlotte,Production,1.0
+E11480,Valdane US,Tulsa,Production,1.0
+E11481,Valdane US,Tulsa,Production,1.0
+E11482,Valdane US,Tulsa,Production,1.0
+E11483,Valdane US,Tulsa,Production,1.0
+E11484,Valdane US,Tulsa,Production,1.0
+E11485,Valdane US,Tulsa,Production,1.0
+E11486,Valdane US,Tulsa,Production,1.0
+E11487,Valdane US,Tulsa,Production,1.0
+E11488,Valdane US,Tulsa,Production,1.0
+E11489,Valdane US,Tulsa,Production,1.0
+E11490,Valdane US,Tulsa,Production,1.0
+E11491,Valdane US,Tulsa,Production,1.0
+E11492,Valdane US,Tulsa,Production,1.0
+E11493,Valdane US,Tulsa,Production,1.0
+E11494,Valdane US,Tulsa,Production,1.0
+E11495,Valdane US,Tulsa,Production,1.0
+E11496,Valdane US,Tulsa,Production,1.0
+E11497,Valdane US,Tulsa,Production,1.0
+E11498,Valdane US,Tulsa,Production,1.0
+E11499,Valdane US,Tulsa,Production,1.0
+E11500,Valdane US,Tulsa,Production,1.0
+E11501,Valdane US,Tulsa,Production,1.0
+E11502,Valdane US,Tulsa,Production,1.0
+E11503,Valdane US,Tulsa,Production,1.0
+E11504,Valdane US,Tulsa,Production,1.0
+E11505,Valdane US,Tulsa,Production,1.0
+E11506,Valdane US,Tulsa,Production,1.0
+E11507,Valdane US,Tulsa,Production,1.0
+E11508,Valdane US,Tulsa,Production,1.0
+E11509,Valdane US,Tulsa,Production,1.0
+E11510,Valdane US,Tulsa,Production,1.0
+E11511,Valdane US,Tulsa,Production,1.0
+E11512,Valdane US,Tulsa,Production,1.0
+E11513,Valdane US,Tulsa,Production,1.0
+E11514,Valdane US,Tulsa,Production,1.0
+E11515,Valdane US,Tulsa,Production,1.0
+E11516,Valdane US,Tulsa,Production,1.0
+E11517,Valdane US,Tulsa,Production,1.0
+E11518,Valdane US,Tulsa,Production,1.0
+E11519,Valdane US,Tulsa,Production,1.0
+E11520,Valdane US,Tulsa,Production,1.0
+E11521,Valdane US,Tulsa,Production,1.0
+E11522,Valdane US,Tulsa,Production,1.0
+E11523,Valdane US,Tulsa,Production,1.0
+E11524,Valdane US,Tulsa,Production,1.0
+E11525,Valdane MX,Queretaro,Production,1.0
+E11526,Valdane MX,Queretaro,Production,1.0
+E11527,Valdane MX,Queretaro,Production,1.0
+E11528,Valdane MX,Queretaro,Production,1.0
+E11529,Valdane MX,Queretaro,Production,1.0
+E11530,Valdane MX,Queretaro,Production,1.0
+E11531,Valdane MX,Queretaro,Production,1.0
+E11532,Valdane MX,Queretaro,Production,1.0
+E11533,Valdane MX,Queretaro,Production,1.0
+E11534,Valdane MX,Queretaro,Production,1.0
+E11535,Valdane MX,Queretaro,Production,0.5
+E11536,Valdane MX,Queretaro,Production,1.0
+E11537,Valdane MX,Queretaro,Production,0.5
+E11538,Valdane MX,Queretaro,Production,0.5
+E11539,Valdane MX,Queretaro,Production,1.0
+E11540,Valdane MX,Queretaro,Production,1.0
+E11541,Valdane MX,Queretaro,Production,1.0
+E11542,Valdane MX,Queretaro,Production,1.0
+E11543,Valdane MX,Queretaro,Production,1.0
+E11544,Valdane MX,Queretaro,Production,1.0
+E11545,Valdane MX,Queretaro,Production,1.0
+E11546,Valdane MX,Queretaro,Production,1.0
+E11547,Valdane MX,Queretaro,Production,0.5
+E11548,Valdane MX,Queretaro,Production,1.0
+E11549,Valdane MX,Queretaro,Production,1.0
+E11550,Valdane MX,Queretaro,Production,1.0
+E11551,Valdane MX,Queretaro,Production,1.0
+E11552,Valdane MX,Queretaro,Production,1.0
+E11553,Valdane MX,Queretaro,Production,1.0
+E11554,Valdane MX,Queretaro,Production,1.0
+E11555,Valdane MX,Queretaro,Production,1.0
+E11556,Valdane MX,Queretaro,Production,1.0
+E11557,Valdane MX,Queretaro,Production,1.0
+E11558,Valdane MX,Queretaro,Production,1.0
+E11559,Valdane MX,Queretaro,Production,1.0
+E11560,Valdane MX,Queretaro,Production,1.0
+E11561,Valdane MX,Queretaro,Production,0.5
+E11562,Valdane MX,Queretaro,Production,1.0
+E11563,Valdane MX,Queretaro,Production,1.0
+E11564,Valdane MX,Queretaro,Production,1.0
+E11565,Valdane MX,Queretaro,Production,1.0
+E11566,Valdane MX,Queretaro,Production,1.0
+E11567,Valdane MX,Queretaro,Production,1.0
+E11568,Valdane MX,Queretaro,Production,1.0
+E11569,Valdane MX,Queretaro,Production,1.0
+E11570,Valdane MX,Queretaro,Production,1.0
+E11571,Valdane MX,Queretaro,Production,1.0
+E11572,Valdane MX,Queretaro,Production,1.0
+E11573,Valdane MX,Queretaro,Production,0.5
+E11574,Valdane MX,Queretaro,Production,1.0
+E11575,Valdane MX,Queretaro,Production,1.0
+E11576,Valdane MX,Queretaro,Production,1.0
+E11577,Valdane MX,Queretaro,Production,1.0
+E11578,Valdane MX,Queretaro,Production,0.5
+E11579,Valdane MX,Queretaro,Production,1.0
+E11580,Valdane MX,Queretaro,Production,1.0
+E11581,Valdane MX,Queretaro,Production,1.0
+E11582,Valdane MX,Queretaro,Production,1.0
+E11583,Valdane MX,Queretaro,Production,1.0
+E11584,Valdane MX,Queretaro,Production,1.0
+E11585,Valdane MX,Queretaro,Production,1.0
+E11586,Valdane MX,Queretaro,Production,1.0
+E11587,Valdane MX,Queretaro,Production,1.0
+E11588,Valdane MX,Queretaro,Production,1.0
+E11589,Valdane MX,Queretaro,Production,1.0
+E11590,Valdane MX,Queretaro,Production,1.0
+E11591,Valdane MX,Queretaro,Production,1.0
+E11592,Valdane MX,Queretaro,Production,1.0
+E11593,Valdane MX,Queretaro,Production,1.0
+E11594,Valdane MX,Queretaro,Production,1.0
+E11595,Valdane MX,Queretaro,Production,1.0
+E11596,Valdane MX,Queretaro,Production,1.0
+E11597,Valdane MX,Queretaro,Production,1.0
+E11598,Valdane MX,Queretaro,Production,1.0
+E11599,Valdane MX,Queretaro,Production,1.0
+E11600,Valdane MX,Queretaro,Production,1.0
+E11601,Valdane MX,Queretaro,Production,1.0
+E11602,Valdane MX,Queretaro,Production,1.0
+E11603,Valdane MX,Queretaro,Production,1.0
+E11604,Valdane MX,Queretaro,Production,1.0
+E11605,Valdane MX,Queretaro,Production,1.0
+E11606,Valdane MX,Queretaro,Production,1.0
+E11607,Valdane MX,Queretaro,Production,1.0
+E11608,Valdane MX,Queretaro,Production,1.0
+E11609,Valdane MX,Queretaro,Production,1.0
+E11610,Valdane MX,Queretaro,Production,0.5
+E11611,Valdane MX,Queretaro,Production,1.0
+E11612,Valdane MX,Queretaro,Production,1.0
+E11613,Valdane MX,Queretaro,Production,1.0
+E11614,Valdane MX,Queretaro,Production,1.0
+E11615,Valdane MX,Queretaro,Production,1.0
+E11616,Valdane MX,Queretaro,Production,1.0
+E11617,Valdane MX,Queretaro,Production,1.0
+E11618,Valdane MX,Queretaro,Production,1.0
+E11619,Valdane MX,Queretaro,Production,1.0
+E11620,Valdane MX,Queretaro,Production,1.0
+E11621,Valdane MX,Queretaro,Production,1.0
+E11622,Valdane MX,Queretaro,Production,1.0
+E11623,Valdane MX,Queretaro,Production,1.0
+E11624,Valdane MX,Queretaro,Production,1.0
+E11625,Valdane MX,Queretaro,Production,1.0
+E11626,Valdane MX,Queretaro,Production,1.0
+E11627,Valdane MX,Queretaro,Production,1.0
+E11628,Valdane MX,Queretaro,Production,1.0
+E11629,Valdane MX,Queretaro,Production,1.0
+E11630,Valdane MX,Queretaro,Production,1.0
+E11631,Valdane MX,Queretaro,Production,1.0
+E11632,Valdane MX,Queretaro,Production,1.0
+E11633,Valdane MX,Queretaro,Production,1.0
+E11634,Valdane MX,Queretaro,Production,1.0
+E11635,Valdane MX,Queretaro,Production,1.0
+E11636,Valdane MX,Queretaro,Production,1.0
+E11637,Valdane MX,Queretaro,Production,1.0
+E11638,Valdane MX,Queretaro,Production,1.0
+E11639,Valdane MX,Queretaro,Production,0.5
+E11640,Valdane MX,Queretaro,Production,1.0
+E11641,Valdane MX,Queretaro,Production,1.0
+E11642,Valdane MX,Queretaro,Production,1.0
+E11643,Valdane MX,Queretaro,Production,1.0
+E11644,Valdane MX,Queretaro,Production,1.0
+E11645,Valdane MX,Queretaro,Production,1.0
+E11646,Valdane MX,Queretaro,Production,1.0
+E11647,Valdane MX,Queretaro,Production,1.0
+E11648,Valdane MX,Queretaro,Production,1.0
+E11649,Valdane MX,Queretaro,Production,1.0
+E11650,Valdane MX,Queretaro,Production,1.0
+E11651,Valdane CN,Suzhou,Production,1.0
+E11652,Valdane CN,Suzhou,Production,1.0
+E11653,Valdane CN,Suzhou,Production,1.0
+E11654,Valdane CN,Suzhou,Production,1.0
+E11655,Valdane CN,Suzhou,Production,1.0
+E11656,Valdane CN,Suzhou,Production,1.0
+E11657,Valdane CN,Suzhou,Production,1.0
+E11658,Valdane CN,Suzhou,Production,1.0
+E11659,Valdane CN,Suzhou,Production,1.0
+E11660,Valdane CN,Suzhou,Production,1.0
+E11661,Valdane CN,Suzhou,Production,1.0
+E11662,Valdane CN,Suzhou,Production,1.0
+E11663,Valdane CN,Suzhou,Production,1.0
+E11664,Valdane CN,Suzhou,Production,1.0
+E11665,Valdane CN,Suzhou,Production,1.0
+E11666,Valdane CN,Suzhou,Production,1.0
+E11667,Valdane CN,Suzhou,Production,1.0
+E11668,Valdane CN,Suzhou,Production,1.0
+E11669,Valdane CN,Suzhou,Production,1.0
+E11670,Valdane CN,Suzhou,Production,1.0
+E11671,Valdane CN,Suzhou,Production,1.0
+E11672,Valdane CN,Suzhou,Production,1.0
+E11673,Valdane CN,Suzhou,Production,1.0
+E11674,Valdane CN,Suzhou,Production,1.0
+E11675,Valdane CN,Suzhou,Production,0.5
+E11676,Valdane CN,Suzhou,Production,1.0
+E11677,Valdane CN,Suzhou,Production,1.0
+E11678,Valdane CN,Suzhou,Production,1.0
+E11679,Valdane CN,Suzhou,Production,0.5
+E11680,Valdane CN,Suzhou,Production,1.0
+E11681,Valdane CN,Suzhou,Production,1.0
+E11682,Valdane CN,Suzhou,Production,1.0
+E11683,Valdane CN,Suzhou,Production,1.0
+E11684,Valdane CN,Suzhou,Production,1.0
+E11685,Valdane CN,Suzhou,Production,1.0
+E11686,Valdane CN,Suzhou,Production,1.0
+E11687,Valdane CN,Suzhou,Production,1.0
+E11688,Valdane CN,Suzhou,Production,1.0
+E11689,Valdane CN,Suzhou,Production,1.0
+E11690,Valdane CN,Suzhou,Production,1.0
+E11691,Valdane CN,Suzhou,Production,1.0
+E11692,Valdane CN,Suzhou,Production,1.0
+E11693,Valdane CN,Suzhou,Production,1.0
+E11694,Valdane CN,Suzhou,Production,1.0
+E11695,Valdane CN,Suzhou,Production,1.0
+E11696,Valdane CN,Suzhou,Production,1.0
+E11697,Valdane CN,Suzhou,Production,1.0
+E11698,Valdane CN,Suzhou,Production,1.0
+E11699,Valdane CN,Suzhou,Production,1.0
+E11700,Valdane CN,Suzhou,Production,1.0
+E11701,Valdane CN,Suzhou,Production,1.0
+E11702,Valdane CN,Suzhou,Production,1.0
+E11703,Valdane CN,Suzhou,Production,1.0
+E11704,Valdane CN,Suzhou,Production,1.0
+E11705,Valdane CN,Suzhou,Production,1.0
+E11706,Valdane CN,Suzhou,Production,1.0
+E11707,Valdane CN,Suzhou,Production,1.0
+E11708,Valdane CN,Suzhou,Production,1.0
+E11709,Valdane CN,Suzhou,Production,1.0
+E11710,Valdane CN,Suzhou,Production,1.0
+E11711,Valdane CN,Suzhou,Production,1.0
+E11712,Valdane CN,Suzhou,Production,1.0
+E11713,Valdane CN,Suzhou,Production,1.0
+E11714,Valdane CN,Suzhou,Production,1.0
+E11715,Valdane CN,Suzhou,Production,1.0
+E11716,Valdane CN,Suzhou,Production,1.0
+E11717,Valdane CN,Suzhou,Production,1.0
+E11718,Valdane CN,Suzhou,Production,1.0
+E11719,Valdane CN,Suzhou,Production,1.0
+E11720,Valdane CN,Suzhou,Production,1.0
+E11721,Valdane CN,Suzhou,Production,1.0
+E11722,Valdane CN,Suzhou,Production,1.0
+E11723,Valdane CN,Suzhou,Production,0.5
+E11724,Valdane CN,Suzhou,Production,1.0
+E11725,Valdane CN,Suzhou,Production,1.0
+E11726,Valdane CN,Suzhou,Production,1.0
+E11727,Valdane CN,Suzhou,Production,1.0
+E11728,Valdane CN,Suzhou,Production,1.0
+E11729,Valdane CN,Suzhou,Production,1.0
+E11730,Valdane CN,Suzhou,Production,1.0
+E11731,Valdane CN,Suzhou,Production,1.0
+E11732,Valdane CN,Ningbo,Production,1.0
+E11733,Valdane CN,Ningbo,Production,1.0
+E11734,Valdane CN,Ningbo,Production,1.0
+E11735,Valdane CN,Ningbo,Production,1.0
+E11736,Valdane CN,Ningbo,Production,1.0
+E11737,Valdane CN,Ningbo,Production,1.0
+E11738,Valdane CN,Ningbo,Production,1.0
+E11739,Valdane CN,Ningbo,Production,1.0
+E11740,Valdane CN,Ningbo,Production,1.0
+E11741,Valdane CN,Ningbo,Production,1.0
+E11742,Valdane CN,Ningbo,Production,1.0
+E11743,Valdane CN,Ningbo,Production,1.0
+E11744,Valdane CN,Ningbo,Production,1.0
+E11745,Valdane CN,Ningbo,Production,1.0
+E11746,Valdane CN,Ningbo,Production,1.0
+E11747,Valdane CN,Ningbo,Production,1.0
+E11748,Valdane CN,Ningbo,Production,1.0
+E11749,Valdane CN,Ningbo,Production,1.0
+E11750,Valdane CN,Ningbo,Production,1.0
+E11751,Valdane CN,Ningbo,Production,1.0
+E11752,Valdane CN,Ningbo,Production,1.0
+E11753,Valdane CN,Ningbo,Production,1.0
+E11754,Valdane CN,Ningbo,Production,1.0
+E11755,Valdane CN,Ningbo,Production,1.0
+E11756,Valdane CN,Ningbo,Production,1.0
+E11757,Valdane CN,Ningbo,Production,1.0
+E11758,Valdane CN,Ningbo,Production,1.0
+E11759,Valdane CN,Ningbo,Production,1.0
+E11760,Valdane CN,Ningbo,Production,1.0
+E11761,Valdane CN,Ningbo,Production,1.0
+E11762,Valdane CN,Ningbo,Production,1.0
+E11763,Valdane CN,Ningbo,Production,1.0
+E11764,Valdane CN,Ningbo,Production,1.0
+E11765,Valdane CN,Ningbo,Production,1.0
+E11766,Valdane CN,Ningbo,Production,1.0
+E11767,Valdane CN,Ningbo,Production,1.0
+E11768,Valdane CN,Ningbo,Production,1.0
+E11769,Valdane CN,Ningbo,Production,1.0
+E11770,Valdane CN,Ningbo,Production,1.0
+E11771,Valdane CN,Ningbo,Production,1.0
+E11772,Valdane CN,Ningbo,Production,1.0
+E11773,Valdane CN,Ningbo,Production,1.0
+E11774,Valdane CN,Ningbo,Production,1.0
+E11775,Valdane CN,Ningbo,Production,1.0
+E11776,Valdane CN,Ningbo,Production,1.0
+E11777,Valdane CN,Ningbo,Production,1.0
+E11778,Valdane CN,Ningbo,Production,1.0
+E11779,Valdane CN,Ningbo,Production,1.0
+E11780,Valdane CN,Ningbo,Production,1.0
+E11781,Valdane CN,Ningbo,Production,1.0
+E11782,Valdane CN,Ningbo,Production,1.0
+E11783,Valdane CN,Ningbo,Production,1.0
+E11784,Valdane CN,Ningbo,Production,1.0
+E11785,Valdane CN,Ningbo,Production,1.0
+E11786,Valdane CN,Ningbo,Production,1.0
+E11787,Valdane CN,Ningbo,Production,1.0
+E11788,Valdane CN,Ningbo,Production,1.0
+E11789,Valdane CN,Ningbo,Production,1.0
+E11790,Valdane CN,Ningbo,Production,1.0
+E11791,Valdane CN,Ningbo,Production,1.0
+E11792,Valdane CN,Ningbo,Production,1.0
+E11793,Valdane CN,Ningbo,Production,1.0
+E11794,Valdane CN,Ningbo,Production,1.0
+E11795,Valdane CN,Ningbo,Production,1.0
+E11796,Valdane CN,Ningbo,Production,1.0
+E11797,Valdane CN,Ningbo,Production,1.0
+E11798,Valdane CN,Ningbo,Production,1.0
+E11799,Valdane CN,Ningbo,Production,1.0
+E11800,Valdane CN,Ningbo,Production,1.0
+E11801,Valdane CN,Ningbo,Production,1.0
+E11802,Valdane CN,Ningbo,Production,1.0
+E11803,Valdane CN,Ningbo,Production,1.0
+E11804,Valdane CN,Ningbo,Production,1.0
+E11805,Valdane CN,Ningbo,Production,1.0
+E11806,Valdane CN,Ningbo,Production,1.0
+E11807,Valdane CN,Ningbo,Production,1.0
+E11808,Valdane CN,Ningbo,Production,1.0
+E11809,Valdane CN,Ningbo,Production,1.0
+E11810,Valdane CN,Ningbo,Production,1.0
+E11811,Valdane CN,Ningbo,Production,1.0
+E11812,Valdane CN,Ningbo,Production,1.0
+E11813,Valdane CN,Ningbo,Production,1.0
+E11814,Valdane CN,Ningbo,Production,1.0
+E11815,Valdane CN,Ningbo,Production,1.0
+E11816,Valdane CN,Ningbo,Production,1.0
+E11817,Valdane CN,Ningbo,Production,1.0
+E11818,Valdane CN,Ningbo,Production,1.0
+E11819,Valdane CN,Ningbo,Production,1.0
+E11820,Valdane CN,Ningbo,Production,1.0
+E11821,Valdane IN,Pune,Production,1.0
+E11822,Valdane IN,Pune,Production,1.0
+E11823,Valdane IN,Pune,Production,1.0
+E11824,Valdane IN,Pune,Production,0.5
+E11825,Valdane IN,Pune,Production,1.0
+E11826,Valdane IN,Pune,Production,1.0
+E11827,Valdane IN,Pune,Production,1.0
+E11828,Valdane IN,Pune,Production,1.0
+E11829,Valdane IN,Pune,Production,1.0
+E11830,Valdane IN,Pune,Production,1.0
+E11831,Valdane IN,Pune,Production,1.0
+E11832,Valdane IN,Pune,Production,1.0
+E11833,Valdane IN,Pune,Production,1.0
+E11834,Valdane IN,Pune,Production,1.0
+E11835,Valdane IN,Pune,Production,1.0
+E11836,Valdane IN,Pune,Production,1.0
+E11837,Valdane IN,Pune,Production,1.0
+E11838,Valdane IN,Pune,Production,1.0
+E11839,Valdane IN,Pune,Production,1.0
+E11840,Valdane IN,Pune,Production,1.0
+E11841,Valdane IN,Pune,Production,1.0
+E11842,Valdane IN,Pune,Production,1.0
+E11843,Valdane IN,Pune,Production,1.0
+E11844,Valdane IN,Pune,Production,1.0
+E11845,Valdane IN,Pune,Production,1.0
+E11846,Valdane IN,Pune,Production,1.0
+E11847,Valdane IN,Pune,Production,1.0
+E11848,Valdane IN,Pune,Production,1.0
+E11849,Valdane IN,Pune,Production,1.0
+E11850,Valdane IN,Pune,Production,1.0
+E11851,Valdane IN,Pune,Production,1.0
+E11852,Valdane IN,Pune,Production,1.0
+E11853,Valdane IN,Pune,Production,1.0
+E11854,Valdane IN,Pune,Production,1.0
+E11855,Valdane IN,Pune,Production,1.0
+E11856,Valdane IN,Pune,Production,1.0
+E11857,Valdane IN,Pune,Production,1.0
+E11858,Valdane IN,Pune,Production,1.0
+E11859,Valdane IN,Pune,Production,1.0
+E11860,Valdane IN,Pune,Production,1.0
+E11861,Valdane IN,Pune,Production,1.0
+E11862,Valdane IN,Pune,Production,1.0
+E11863,Valdane IN,Pune,Production,1.0
+E11864,Valdane IN,Pune,Production,1.0
+E11865,Valdane IN,Pune,Production,1.0
+E11866,Valdane IN,Pune,Production,1.0
+E11867,Valdane IN,Pune,Production,1.0
+E11868,Valdane IN,Pune,Production,1.0
+E11869,Valdane IN,Pune,Production,1.0
+E11870,Valdane IN,Pune,Production,1.0
+E11871,Valdane IN,Pune,Production,1.0
+E11872,Valdane IN,Pune,Production,1.0
+E11873,Valdane IN,Pune,Production,1.0
+E11874,Valdane IN,Pune,Production,1.0
+E11875,Valdane IN,Pune,Production,1.0
+E11876,Valdane IN,Pune,Production,1.0
+E11877,Valdane IN,Pune,Production,1.0
+E11878,Valdane IN,Pune,Production,1.0
+E11879,Valdane IN,Pune,Production,1.0
+E11880,Valdane IN,Pune,Production,1.0
+E11881,Valdane IN,Pune,Production,1.0
+E11882,Valdane IN,Pune,Production,1.0
+E11883,Valdane IN,Pune,Production,1.0
+E11884,Valdane IN,Pune,Production,1.0
+E11885,Valdane IN,Pune,Production,1.0
+E11886,Valdane IN,Pune,Production,1.0
+E11887,Valdane IN,Chennai,Production,1.0
+E11888,Valdane IN,Chennai,Production,1.0
+E11889,Valdane IN,Chennai,Production,1.0
+E11890,Valdane IN,Chennai,Production,1.0
+E11891,Valdane IN,Chennai,Production,1.0
+E11892,Valdane IN,Chennai,Production,1.0
+E11893,Valdane IN,Chennai,Production,1.0
+E11894,Valdane IN,Chennai,Production,1.0
+E11895,Valdane IN,Chennai,Production,1.0
+E11896,Valdane IN,Chennai,Production,1.0
+E11897,Valdane IN,Chennai,Production,1.0
+E11898,Valdane IN,Chennai,Production,1.0
+E11899,Valdane IN,Chennai,Production,1.0
+E11900,Valdane IN,Chennai,Production,1.0
+E11901,Valdane IN,Chennai,Production,1.0
+E11902,Valdane IN,Chennai,Production,1.0
+E11903,Valdane IN,Chennai,Production,1.0
+E11904,Valdane IN,Chennai,Production,1.0
+E11905,Valdane IN,Chennai,Production,1.0
+E11906,Valdane IN,Chennai,Production,1.0
+E11907,Valdane IN,Chennai,Production,1.0
+E11908,Valdane IN,Chennai,Production,0.5
+E11909,Valdane IN,Chennai,Production,1.0
+E11910,Valdane IN,Chennai,Production,1.0
+E11911,Valdane IN,Chennai,Production,1.0
+E11912,Valdane IN,Chennai,Production,0.5
+E11913,Valdane IN,Pune Tech Centre,Production,1.0
+E11914,Valdane IN,Pune Tech Centre,Production,1.0
+E11915,Valdane IN,Pune Tech Centre,Production,0.5
+E11916,Valdane IN,Pune Tech Centre,Production,1.0
+E11917,Valdane IN,Pune Tech Centre,Production,1.0
+E11918,Valdane IN,Pune Tech Centre,Production,1.0
+E11919,Valdane IN,Pune Tech Centre,Production,1.0
+E11920,Valdane IN,Pune Tech Centre,Production,1.0
+E11921,Valdane IN,Pune Tech Centre,Production,1.0
+E11922,Valdane IN,Pune Tech Centre,Production,1.0
+E11923,Valdane IN,Pune Tech Centre,Production,1.0
+E11924,Valdane IN,Pune Tech Centre,Production,1.0
+E11925,Valdane IN,Pune Tech Centre,Production,1.0
+E11926,Valdane IN,Pune Tech Centre,Production,0.5
+E11927,Valdane IN,Pune Tech Centre,Production,1.0
+E11928,Valdane IN,Pune Tech Centre,Production,1.0

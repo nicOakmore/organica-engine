@@ -1,0 +1,12 @@
+category,asset,count,site
+End user equipment,Windows devices,2010,Mannheim HQ
+End user equipment,macOS devices,40,
+End user equipment,Mobile devices,640,
+End user equipment,Shop-floor terminals,310,
+Network,Switches,240,
+Network,Access points,410,
+Network,Gateways and firewalls,38,
+Hosting,Physical servers (own),24,
+Hosting,Virtual servers (own),155,
+Hosting,Virtual servers (parent data centre),210,
+Hosting,Virtual servers (Azure),46,

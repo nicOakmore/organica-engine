@@ -1,0 +1,6 @@
+step,inhouse_unit,inhouse_share,outsourced_unit,note,lead_time,hr_functions
+R&D,"Design, engineering, testing",1.0,"Design, engineering, testing",,2 to 4 years,R&D
+Component sourcing,Own-engineered parts,0.3,OEM components,Purchasing,Up to 6 months,Purchasing
+Assembly,In-house assembly,0.55,Third-party assembly,,1 day to 4 weeks,Production;Process management;Quality & RA
+Warehousing,Own warehouses,0.7,3PL,,1 to 14 days,Logistics
+Customer service,Service centre,0.85,Distributor service,,Up to 5 weeks,Customer service;Technical service

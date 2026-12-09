@@ -1,0 +1,19 @@
+project,category,budget_eur_m,spent_eur_m,status
+S/4HANA migration,ERP,9.5,1.2,Planned
+Stand-alone data centre exit,Infrastructure,4.2,0.0,Planned
+MES roll-out Queretaro and Suzhou,Manufacturing,3.1,1.4,Running
+Group application replacement,Finance,2.4,0.0,Planned
+Workday roll-out phase 2,HR,1.6,0.9,Running
+Security operations centre,Security,1.5,0.2,Running
+WAN to SD-WAN,Infrastructure,1.2,0.6,Running
+Salesforce CPQ,CRM,0.9,0.3,Running
+Data platform,Data,0.8,0.5,Running
+Windchill upgrade,Engineering,0.7,0.1,Planned
+Service portal rebuild,CRM,0.5,0.0,Planned
+Shop-floor Wi-Fi,Infrastructure,0.4,0.4,Done
+Citrix decommissioning,Infrastructure,0.4,0.1,Running
+E-invoicing,Finance,0.3,0.2,Running
+Identity and access management,Security,0.3,0.1,Running
+Intranet relaunch,Productivity,0.2,0.2,Done
+Backup modernisation,Infrastructure,0.2,0.0,Planned
+Mobile device management,Security,0.1,0.1,Done

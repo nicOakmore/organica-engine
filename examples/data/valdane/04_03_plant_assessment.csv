@@ -1,0 +1,52 @@
+site,dimension,area,rating_1_to_5
+Mannheim Werk,Enablers,5S and workplace organisation,3
+Mannheim Werk,Enablers,Performance management and KPIs,3
+Mannheim Werk,Enablers,Resource skills and training,2
+Mannheim Werk,Enablers,Continuous improvement process,4
+Mannheim Werk,Enablers,Lean and six sigma capabilities,4
+Mannheim Werk,Enablers,Digitisation,4
+Mannheim Werk,Shop floor,Layout and flow,3
+Mannheim Werk,Shop floor,Cell line and processes,3
+Mannheim Werk,Shop floor,Logistics and inventory,3
+Mannheim Werk,Shop floor,Utilisation and OEE,4
+Mannheim Werk,Shop floor,Quality and yield,4
+Mannheim Werk,Shop floor,Workforce organisation and sizing,3
+Mannheim Werk,Overhead,Plant overhead effectiveness,2
+Mannheim Werk,Overhead,Production planning and scheduling,3
+Mannheim Werk,Overhead,Production engineering and standards,4
+Mannheim Werk,Overhead,Quality management,4
+Mannheim Werk,Overhead,Total productive maintenance,4
+Brno,Enablers,5S and workplace organisation,2
+Brno,Enablers,Performance management and KPIs,3
+Brno,Enablers,Resource skills and training,1
+Brno,Enablers,Continuous improvement process,3
+Brno,Enablers,Lean and six sigma capabilities,3
+Brno,Enablers,Digitisation,4
+Brno,Shop floor,Layout and flow,3
+Brno,Shop floor,Cell line and processes,5
+Brno,Shop floor,Logistics and inventory,3
+Brno,Shop floor,Utilisation and OEE,4
+Brno,Shop floor,Quality and yield,3
+Brno,Shop floor,Workforce organisation and sizing,2
+Brno,Overhead,Plant overhead effectiveness,3
+Brno,Overhead,Production planning and scheduling,3
+Brno,Overhead,Production engineering and standards,4
+Brno,Overhead,Quality management,3
+Brno,Overhead,Total productive maintenance,4
+Queretaro,Enablers,5S and workplace organisation,3
+Queretaro,Enablers,Performance management and KPIs,3
+Queretaro,Enablers,Resource skills and training,3
+Queretaro,Enablers,Continuous improvement process,2
+Queretaro,Enablers,Lean and six sigma capabilities,2
+Queretaro,Enablers,Digitisation,2
+Queretaro,Shop floor,Layout and flow,3
+Queretaro,Shop floor,Cell line and processes,2
+Queretaro,Shop floor,Logistics and inventory,3
+Queretaro,Shop floor,Utilisation and OEE,4
+Queretaro,Shop floor,Quality and yield,2
+Queretaro,Shop floor,Workforce organisation and sizing,2
+Queretaro,Overhead,Plant overhead effectiveness,3
+Queretaro,Overhead,Production planning and scheduling,3
+Queretaro,Overhead,Production engineering and standards,1
+Queretaro,Overhead,Quality management,2
+Queretaro,Overhead,Total productive maintenance,3

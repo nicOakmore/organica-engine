@@ -1,0 +1,23 @@
+domain,application,vendor,hosting,lifecycle,criticality,technical_health_1_to_5,users,annual_cost_eur_m,end_of_support
+ERP,SAP ECC 6.0,SAP,On-premise,Migrate,High,2,1900,1.9,2027-12
+ERP,SAP BW,SAP,On-premise,Retire,Medium,2,140,0.3,2027-12
+Finance,Consolidation (group tool),Parent,Parent data centre,Migrate,High,3,25,0.0,
+Finance,Treasury (group tool),Parent,Parent data centre,Migrate,Medium,3,6,0.0,
+CRM,Salesforce Sales Cloud,Salesforce,SaaS,Invest,High,4,180,0.4,
+CRM,Service portal,In-house,,Maintain,Medium,3,60,0.1,
+Engineering,PTC Windchill,PTC,On-premise,Maintain,High,3,210,0.5,2028-06
+Engineering,SolidWorks,Dassault,On-premise,Maintain,High,4,140,0.4,
+Engineering,Ansys,Ansys,On-premise,Maintain,Low,4,20,0.2,
+Manufacturing,"MES (Mannheim, Brno)",Siemens,On-premise,Invest,High,3,420,0.6,
+Manufacturing,Legacy MES (Queretaro),In-house,,Retire,High,1,110,0.1,2026-06
+Manufacturing,QMS,Siemens,Private cloud,Maintain,Medium,3,160,0.2,
+Supply chain,WMS,Manhattan,SaaS,Invest,High,4,120,0.3,
+Supply chain,Transport management,Parent,Parent data centre,Migrate,Medium,2,40,0.0,
+HR,Payroll (group provider),Parent,Parent data centre,Migrate,High,3,30,0.0,
+HR,Workday HCM,Workday,SaaS,Invest,Medium,4,1950,0.5,
+Productivity,Microsoft 365,Microsoft,SaaS,Maintain,High,5,2050,0.9,
+Productivity,Jira and Confluence,Atlassian,SaaS,Maintain,Low,4,260,0.1,
+IT and infrastructure,ServiceNow ITSM,ServiceNow,SaaS,Maintain,Medium,4,70,0.2,
+IT and infrastructure,Citrix virtual desktop,Citrix,Parent data centre,Retire,Medium,2,300,0.3,2026-12
+IT and infrastructure,Integration platform,Parent,,Migrate,High,2,0,0.2,
+IT and infrastructure,Meraki network management,Cisco,SaaS,Maintain,Medium,4,8,0.1,

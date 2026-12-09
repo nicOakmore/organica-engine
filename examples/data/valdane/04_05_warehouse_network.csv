@@ -1,0 +1,10 @@
+warehouse,country,lat,lon,operator,sqm,role,scenario
+Mannheim DC,Germany,49.5,8.5,Own,42000,Main distribution,Status quo
+Brno DC,Czech Republic,49.2,16.6,Own,18000,Distribution,Status quo
+Venlo 3PL,Netherlands,51.4,6.2,3PL,25000,Overflow storage,Status quo
+Lyon 3PL,France,45.8,4.8,3PL,6000,Returns,Status quo
+Mannheim DC,Germany,49.5,8.5,Own,42000,Main distribution,Target
+Brno DC,Czech Republic,49.2,16.6,Own,24000,Distribution and returns,Target
+Milan 3PL,Italy,45.5,9.2,3PL,9000,Cross-docking south,Target
+Poznan 3PL,Poland,52.4,16.9,3PL,12000,Cross-docking east,Target
+Madrid 3PL,Spain,40.4,-3.7,3PL,7000,Cross-docking west,Target

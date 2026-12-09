@@ -1,0 +1,21 @@
+unit,reports_to,kind,headcount
+CIO,,Role,1.0
+Data science,CIO,Team,4.0
+Head of IT,CIO,Role,1.0
+End user services,Head of IT,Team,1.0
+Helpdesk,End user services,Team,7.0
+On-site IT,End user services,Team,4.0
+Telecommunication,End user services,Team,2.0
+Business services,Head of IT,Team,1.0
+ERP and finance applications,Business services,Team,6.0
+Engineering applications,Business services,Team,3.0
+Continuous services,Head of IT,Team,1.0
+Security,Continuous services,Team,3.0
+Infrastructure,Continuous services,Team,4.0
+Local IT,Head of IT,Team,
+Local IT Czech Republic,Local IT,Team,5.0
+Local IT United States,Local IT,Team,2.0
+Local IT Mexico,Local IT,Team,
+Local IT China,Local IT,Team,
+Head of digital,CIO,Role,1.0
+Digital development,Head of digital,Team,2.0

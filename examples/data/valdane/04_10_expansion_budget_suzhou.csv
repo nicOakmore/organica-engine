@@ -1,0 +1,8 @@
+cost_class,cost_item,eur_m
+Direct,Equipment,11.5
+Direct,Controls and OT,3.8
+Direct,Piping and insulation,3.2
+Direct,Civil engineering,2.1
+Direct,Other,1.4
+Indirect,Engineering and project management,7.0
+Contingency,Contingency,2.0

@@ -1,0 +1,31 @@
+business_unit,cost_type,cost_eur_m
+Pumps,Material cost,130.6
+Pumps,Manufacturing cost,45.6
+Pumps,S&M,22.2
+Pumps,G&A,14.3
+Pumps,R&D,4.3
+Dosing systems,Material cost,45.9
+Dosing systems,Manufacturing cost,13.0
+Dosing systems,S&M,6.8
+Dosing systems,G&A,4.4
+Dosing systems,R&D,1.4
+Fluid components,Material cost,37.4
+Fluid components,Manufacturing cost,12.0
+Fluid components,S&M,6.3
+Fluid components,G&A,3.1
+Fluid components,R&D,0.9
+Service,Material cost,25.1
+Service,Manufacturing cost,6.3
+Service,S&M,4.4
+Service,G&A,1.6
+Service,R&D,0.7
+Spare parts,Material cost,21.2
+Spare parts,Manufacturing cost,5.3
+Spare parts,S&M,3.3
+Spare parts,G&A,1.7
+Spare parts,R&D,0.4
+Other,Material cost,7.2
+Other,Manufacturing cost,2.4
+Other,S&M,1.7
+Other,G&A,0.9
+Other,R&D,0.3

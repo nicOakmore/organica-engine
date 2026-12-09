@@ -1,0 +1,49 @@
+year,customer,revenue_eur_m
+FY23A,Customer A,31.0
+FY23A,Customer B,24.3
+FY23A,Customer C,18.8
+FY23A,Customer D,15.4
+FY23A,Customer E,13.7
+FY23A,Customer F,11.5
+FY23A,Customer G,11.0
+FY23A,Customer H,10.5
+FY23A,Customer I,8.8
+FY23A,Customer J,8.3
+FY23A,Customer K,7.1
+FY23A,Customer L,6.6
+FY23A,Customer M,6.0
+FY23A,Customer N,5.3
+FY23A,Customer O,5.0
+FY23A,All other customers,285.9
+FY24A,Customer A,33.1
+FY24A,Customer B,23.6
+FY24A,Customer C,19.4
+FY24A,Customer D,15.4
+FY24A,Customer E,13.8
+FY24A,Customer F,11.6
+FY24A,Customer G,11.3
+FY24A,Customer H,9.9
+FY24A,Customer I,9.5
+FY24A,Customer J,8.9
+FY24A,Customer K,7.2
+FY24A,Customer L,6.1
+FY24A,Customer M,6.1
+FY24A,Customer N,5.7
+FY24A,Customer O,5.2
+FY24A,All other customers,303.9
+FY25A,Customer A,37.1
+FY25A,Customer B,25.4
+FY25A,Customer C,19.7
+FY25A,Customer D,16.7
+FY25A,Customer E,15.8
+FY25A,Customer F,12.5
+FY25A,Customer G,11.9
+FY25A,Customer H,11.2
+FY25A,Customer I,9.5
+FY25A,Customer J,9.1
+FY25A,Customer K,7.6
+FY25A,Customer L,7.0
+FY25A,Customer M,6.2
+FY25A,Customer N,6.0
+FY25A,Customer O,5.7
+FY25A,All other customers,320.6

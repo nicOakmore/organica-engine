@@ -1,0 +1,6 @@
+role,responsibility,reports_to
+CEO,"Strategy, QM, RA, HR, marketing",
+CFO,"Finance, IT, purchasing",CEO
+COO,"Production, logistics, process management",CEO
+CTO,"R&D, technical service",CEO
+CCO,"Sales, customer service",CEO

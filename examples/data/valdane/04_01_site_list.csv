@@ -1,0 +1,16 @@
+site,entity,country,lat,lon,type,size_band,cost_level,capacity_utilisation,on_time_delivery,innovation_fte_share,sga_fte_share,headcount
+Mannheim HQ,Valdane DE,Germany,49.5,8.5,Headquarters,,High-cost,,,,,120
+Mannheim Werk,Valdane DE,Germany,49.5,8.4,Manufacturing,Large,High-cost,0.84,0.95,0.04,0.19,330
+Pforzheim,Valdane DE,Germany,48.9,8.7,Manufacturing,Medium,High-cost,0.63,0.91,0.09,0.16,140
+Kassel,Valdane DE,Germany,51.3,9.5,Manufacturing,Small,High-cost,0.37,0.96,0.22,0.44,55
+Karlsruhe R&D,Valdane DE,Germany,49.0,8.4,R&D,,High-cost,,,,,70
+Brno,Valdane CZ,Czech Republic,49.2,16.6,Manufacturing,Large,Low-cost,0.78,0.97,0.09,0.16,310
+Ostrava,Valdane CZ,Czech Republic,49.8,18.3,Manufacturing,Medium,Low-cost,0.6,0.99,0.18,0.28,120
+Charlotte,Valdane US,United States,35.2,-80.8,Manufacturing,Medium,High-cost,0.68,0.95,0.1,0.36,110
+Tulsa,Valdane US,United States,36.2,-96.0,Manufacturing,Small,High-cost,0.39,0.95,0.0,,45
+Queretaro,Valdane MX,Mexico,20.6,-100.4,Manufacturing,Large,Best-cost,0.76,0.95,0.0,0.21,190
+Suzhou,Valdane CN,China,31.3,120.6,Manufacturing,Large,Best-cost,0.53,0.97,0.0,0.04,160
+Ningbo,Valdane CN,China,29.9,121.5,Manufacturing,Medium,Best-cost,0.9,0.87,0.02,0.44,95
+Pune,Valdane IN,India,18.5,73.9,Manufacturing,Medium,Best-cost,0.54,0.91,0.0,0.04,85
+Chennai,Valdane IN,India,13.1,80.3,Manufacturing,Small,Best-cost,0.37,0.97,0.0,0.62,40
+Pune Tech Centre,Valdane IN,India,18.6,73.8,R&D,,Best-cost,,,,,66

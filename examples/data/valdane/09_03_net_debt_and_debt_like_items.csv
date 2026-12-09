@@ -1,0 +1,14 @@
+item,class,eur_m,balance_sheet_line,period
+Term loan,Financial debt,50.0,Term loan,FY25A
+"Revolving credit facility, drawn",Financial debt,15.0,Revolving credit facility,FY25A
+Accrued interest,Financial debt,0.6,Other current liabilities,FY25A
+Cash and cash equivalents,Cash,-24.6,Cash and cash equivalents,FY25A
+"Trapped cash, China",Cash adjustment,3.2,Cash and cash equivalents,FY25A
+Lease liabilities (IFRS 16),Debt-like,26.0,Lease liabilities,FY25A
+Pension deficit,Debt-like,13.1,Pension provisions,FY25A
+Tax shield on pension deficit (28%),Debt-like,-3.7,Pension provisions,FY25A
+Restructuring provision,Debt-like,2.6,Restructuring provision,FY25A
+"Deferred consideration, 2023 acquisition",Debt-like,1.8,Other current liabilities,FY25A
+"Factoring, off balance sheet",Debt-like,6.5,Off balance sheet,FY25A
+Overdue CAPEX creditors,Debt-like,1.2,Other current liabilities,FY25A
+Prior-year tax audit exposure,Debt-like,0.9,Off balance sheet,FY25A

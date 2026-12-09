@@ -1,0 +1,13 @@
+sales_employee,region,start_date,monthly_salary_eur_k
+SE01,Region North,2019-01-01,8.24
+SE02,Region South,2020-06-01,7.8
+SE03,Central sales,2021-11-01,6.58
+SE04,Region West,2022-04-01,5.95
+SE05,Region North,2019-09-01,4.86
+SE06,Region South,2020-02-01,5.85
+SE07,Central sales,2021-07-01,6.74
+SE08,Region West,2022-12-01,7.27
+SE09,Region North,2019-05-01,8.27
+SE10,Region South,2020-10-01,6.27
+SE11,Central sales,2021-03-01,7.91
+SE12,Region West,2022-08-01,4.75

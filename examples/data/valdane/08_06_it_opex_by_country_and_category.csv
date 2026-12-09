@@ -1,0 +1,109 @@
+year,country,cost_category,opex_eur_m
+FY23A,Germany,Personnel,2.889
+FY23A,Germany,Software,1.824
+FY23A,Germany,Hardware,0.684
+FY23A,Germany,Project-related,0.608
+FY23A,Germany,End-user services,0.988
+FY23A,Germany,Other,0.608
+FY23A,Czech Republic,Personnel,0.697
+FY23A,Czech Republic,Software,0.44
+FY23A,Czech Republic,Hardware,0.165
+FY23A,Czech Republic,Project-related,0.147
+FY23A,Czech Republic,End-user services,0.238
+FY23A,Czech Republic,Other,0.147
+FY23A,United States,Personnel,0.597
+FY23A,United States,Software,0.377
+FY23A,United States,Hardware,0.141
+FY23A,United States,Project-related,0.126
+FY23A,United States,End-user services,0.204
+FY23A,United States,Other,0.126
+FY23A,Mexico,Personnel,0.299
+FY23A,Mexico,Software,0.189
+FY23A,Mexico,Hardware,0.071
+FY23A,Mexico,Project-related,0.063
+FY23A,Mexico,End-user services,0.102
+FY23A,Mexico,Other,0.063
+FY23A,China,Personnel,0.348
+FY23A,China,Software,0.22
+FY23A,China,Hardware,0.083
+FY23A,China,Project-related,0.073
+FY23A,China,End-user services,0.119
+FY23A,China,Other,0.073
+FY23A,India,Personnel,0.149
+FY23A,India,Software,0.094
+FY23A,India,Hardware,0.035
+FY23A,India,Project-related,0.031
+FY23A,India,End-user services,0.051
+FY23A,India,Other,0.031
+FY24A,Germany,Personnel,3.064
+FY24A,Germany,Software,1.935
+FY24A,Germany,Hardware,0.726
+FY24A,Germany,Project-related,0.645
+FY24A,Germany,End-user services,1.048
+FY24A,Germany,Other,0.645
+FY24A,Czech Republic,Personnel,0.739
+FY24A,Czech Republic,Software,0.467
+FY24A,Czech Republic,Hardware,0.175
+FY24A,Czech Republic,Project-related,0.156
+FY24A,Czech Republic,End-user services,0.253
+FY24A,Czech Republic,Other,0.156
+FY24A,United States,Personnel,0.634
+FY24A,United States,Software,0.4
+FY24A,United States,Hardware,0.15
+FY24A,United States,Project-related,0.133
+FY24A,United States,End-user services,0.217
+FY24A,United States,Other,0.133
+FY24A,Mexico,Personnel,0.317
+FY24A,Mexico,Software,0.2
+FY24A,Mexico,Hardware,0.075
+FY24A,Mexico,Project-related,0.067
+FY24A,Mexico,End-user services,0.108
+FY24A,Mexico,Other,0.067
+FY24A,China,Personnel,0.37
+FY24A,China,Software,0.234
+FY24A,China,Hardware,0.088
+FY24A,China,Project-related,0.078
+FY24A,China,End-user services,0.126
+FY24A,China,Other,0.078
+FY24A,India,Personnel,0.158
+FY24A,India,Software,0.1
+FY24A,India,Hardware,0.038
+FY24A,India,Project-related,0.033
+FY24A,India,End-user services,0.054
+FY24A,India,Other,0.033
+FY25A,Germany,Personnel,3.224
+FY25A,Germany,Software,2.035
+FY25A,Germany,Hardware,0.763
+FY25A,Germany,Project-related,0.678
+FY25A,Germany,End-user services,1.102
+FY25A,Germany,Other,0.678
+FY25A,Czech Republic,Personnel,0.778
+FY25A,Czech Republic,Software,0.491
+FY25A,Czech Republic,Hardware,0.184
+FY25A,Czech Republic,Project-related,0.164
+FY25A,Czech Republic,End-user services,0.266
+FY25A,Czech Republic,Other,0.164
+FY25A,United States,Personnel,0.667
+FY25A,United States,Software,0.421
+FY25A,United States,Hardware,0.158
+FY25A,United States,Project-related,0.14
+FY25A,United States,End-user services,0.228
+FY25A,United States,Other,0.14
+FY25A,Mexico,Personnel,0.333
+FY25A,Mexico,Software,0.211
+FY25A,Mexico,Hardware,0.079
+FY25A,Mexico,Project-related,0.07
+FY25A,Mexico,End-user services,0.114
+FY25A,Mexico,Other,0.07
+FY25A,China,Personnel,0.389
+FY25A,China,Software,0.246
+FY25A,China,Hardware,0.092
+FY25A,China,Project-related,0.082
+FY25A,China,End-user services,0.133
+FY25A,China,Other,0.082
+FY25A,India,Personnel,0.167
+FY25A,India,Software,0.105
+FY25A,India,Hardware,0.039
+FY25A,India,Project-related,0.035
+FY25A,India,End-user services,0.057
+FY25A,India,Other,0.035

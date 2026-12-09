@@ -1,0 +1,19 @@
+vendor,service,annual_value_eur_m,start,end,notice_months,change_of_control_clause,contracting_entity
+SAP,ERP licences and maintenance,1.4,2019-01,2027-12,6,Yes,Valdane DE
+Parent (Hollmark),Data centre hosting and SOC,2.1,2024-01,2027-06,3,Yes,Valdane DE
+Parent (Hollmark),"Group applications (consolidation, treasury, payroll)",0.9,2024-01,2027-06,3,Yes,Valdane DE
+Microsoft,Enterprise agreement M365 and Azure,1.2,2024-07,2028-06,3,No,Valdane DE
+Salesforce,Sales Cloud subscriptions,0.4,2025-03,2028-02,3,No,Valdane DE
+Workday,HCM subscription,0.5,2025-01,2029-12,6,Yes,Valdane DE
+Siemens,MES and QMS licences,0.8,2022-01,2029-12,6,No,Valdane DE
+PTC,Windchill maintenance,0.5,2021-07,2028-06,3,No,Valdane DE
+Dassault,SolidWorks subscriptions,0.4,2025-01,2028-12,1,No,Valdane DE
+Citrix,Virtual desktop licences,0.3,2023-01,2027-06,3,No,Valdane DE
+Telekom,WAN and MPLS,0.7,2023-04,2027-03,6,No,Valdane DE
+O2 Czech,Mobile and fixed telephony CZ,0.1,2024-01,2028-12,3,No,Valdane CZ
+Bechtle,Hardware leasing and field services,1.1,2023-01,2028-12,6,No,Valdane DE
+ServiceNow,ITSM subscription,0.2,2025-01,2028-12,3,No,Valdane DE
+Manhattan,WMS subscription,0.3,2024-09,2029-08,6,Yes,Valdane DE
+Atlassian,Jira and Confluence,0.1,2025-06,2028-05,1,No,Valdane DE
+Infosys,Application management services,1.6,2022-04,2027-03,6,Yes,Valdane DE
+Cisco,Meraki licences,0.1,2024-01,2028-12,3,No,Valdane DE

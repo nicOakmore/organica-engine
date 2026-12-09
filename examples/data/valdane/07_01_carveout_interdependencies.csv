@@ -1,0 +1,46 @@
+group,function,dimension,rating_1_to_3,comment
+Operational,Research and development,People,1,Shared test bench with parent in Kassel
+Operational,Research and development,Assets,1,Shared test bench with parent in Kassel
+Operational,Research and development,Processes,2,Shared test bench with parent in Kassel
+Operational,Research and development,Contracts,1,Shared test bench with parent in Kassel
+Operational,Research and development,Systems,2,Shared test bench with parent in Kassel
+Operational,Strategic procurement and logistics,People,2,Group frame contracts for steel and freight
+Operational,Strategic procurement and logistics,Assets,1,Group frame contracts for steel and freight
+Operational,Strategic procurement and logistics,Processes,3,Group frame contracts for steel and freight
+Operational,Strategic procurement and logistics,Contracts,3,Group frame contracts for steel and freight
+Operational,Strategic procurement and logistics,Systems,3,Group frame contracts for steel and freight
+Operational,Manufacturing and assembly,People,1,Self-standing plants
+Operational,Manufacturing and assembly,Assets,1,Self-standing plants
+Operational,Manufacturing and assembly,Processes,1,Self-standing plants
+Operational,Manufacturing and assembly,Contracts,2,Self-standing plants
+Operational,Manufacturing and assembly,Systems,2,Self-standing plants
+Operational,IT and cyber security,People,2,"Parent data centre, group SAP instance and SOC"
+Operational,IT and cyber security,Assets,3,"Parent data centre, group SAP instance and SOC"
+Operational,IT and cyber security,Processes,3,"Parent data centre, group SAP instance and SOC"
+Operational,IT and cyber security,Contracts,3,"Parent data centre, group SAP instance and SOC"
+Operational,IT and cyber security,Systems,3,"Parent data centre, group SAP instance and SOC"
+Central,Business development and strategy,People,1,Own strategy team
+Central,Business development and strategy,Assets,1,Own strategy team
+Central,Business development and strategy,Processes,1,Own strategy team
+Central,Business development and strategy,Contracts,1,Own strategy team
+Central,Business development and strategy,Systems,1,Own strategy team
+Central,Marketing and communications,People,1,"Group brand guidelines, own agency"
+Central,Marketing and communications,Assets,1,"Group brand guidelines, own agency"
+Central,Marketing and communications,Processes,2,"Group brand guidelines, own agency"
+Central,Marketing and communications,Contracts,2,"Group brand guidelines, own agency"
+Central,Marketing and communications,Systems,1,"Group brand guidelines, own agency"
+Central,Legal and compliance,People,2,Group legal for litigation
+Central,Legal and compliance,Assets,1,Group legal for litigation
+Central,Legal and compliance,Processes,2,Group legal for litigation
+Central,Legal and compliance,Contracts,2,Group legal for litigation
+Central,Legal and compliance,Systems,1,Group legal for litigation
+Central,Human resources,People,1,Group payroll provider and HR system
+Central,Human resources,Assets,1,Group payroll provider and HR system
+Central,Human resources,Processes,3,Group payroll provider and HR system
+Central,Human resources,Contracts,2,Group payroll provider and HR system
+Central,Human resources,Systems,3,Group payroll provider and HR system
+Central,Finance and tax,People,2,"Group treasury, tax and consolidation"
+Central,Finance and tax,Assets,1,"Group treasury, tax and consolidation"
+Central,Finance and tax,Processes,3,"Group treasury, tax and consolidation"
+Central,Finance and tax,Contracts,2,"Group treasury, tax and consolidation"
+Central,Finance and tax,Systems,3,"Group treasury, tax and consolidation"
